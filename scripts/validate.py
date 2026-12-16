@@ -46,6 +46,7 @@ def main() -> int:
             errors = [str(exc)]
         for error in errors:
             print(f"{directory.name}: {error}", file=sys.stderr)
+        if errors:
             failed = True
         else:
             print(f"PASS {directory.name}")
