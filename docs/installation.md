@@ -1,0 +1,27 @@
+# Installation
+
+The four skills are plain Markdown instructions following the [Agent Skills specification](https://agentskills.io/specification). Review the source and choose a trusted revision before copying. No executable skill attachments or credentials are required.
+
+## Project installation
+
+Download or clone this repository into a separate directory. In your target project, copy each selected skill directory (not the enclosing `skills` directory) into the location for your client. For example, copy `skills/regression-testing` so the final file is `.agents/skills/regression-testing/SKILL.md`. Do not overwrite an existing skill without reviewing the differences.
+
+| Client | Project directory | Official documentation |
+| --- | --- | --- |
+| Codex | `.agents/skills/` | [OpenAI manual installation](https://developers.openai.com/api/reference/cli) |
+| Claude Code | `.claude/skills/` | [Claude Code skills](https://code.claude.com/docs/en/skills) |
+| Google Antigravity | `.agents/skills/` | [Antigravity skills](https://antigravity.google/docs/skills/) |
+
+Codex and Antigravity may share the same project directory. Install only once there. Claude Code uses a separate directory. Prefer project-local installation to avoid affecting unrelated projects.
+
+## Discovery and smoke test
+
+Open a new session in an authorized disposable project. Check that the selected skill appears in the client's skill interface, explicitly request the skill, and use the read-only example in [examples](examples.md). Record the client version, skill revision, discovery, activation, result and any unexpected tool actions. For Claude Code and Antigravity, use the corresponding slash command when available. Do not treat successful discovery as proof of correct agent behavior.
+
+## Removal
+
+Remove only the copied skill directory after checking it contains no user changes. Restart or reload the client as documented. No system configuration or global permissions need changing.
+
+## Compatibility status
+
+Directory mappings are documentation-based; actual client installation, discovery and behavior have not yet been verified. This is not a vendor endorsement or certification.
