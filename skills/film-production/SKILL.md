@@ -1,6 +1,6 @@
 ---
 name: film-production
-description: Teach, plan, make or review an original narrative film from screenplay through delivery. Use for film bibles, cinematic 3D or live action, multilingual performance, physically grounded motion, VFX, score, editorial continuity, clearances and YouTube release. Adapt to the authorized stage.
+description: Teach, plan, make or review an original narrative film from screenplay through delivery. Use for screenwriting, character arcs, film bibles, cinematic 3D or live action, multilingual performance, physically grounded motion, VFX, render optimization and recovery after interruptions, score, editorial continuity, clearances and YouTube release. Adapt to the authorized stage.
 license: MIT
 ---
 
@@ -11,7 +11,7 @@ Make the audience understand a decision before spending a frame on its consequen
 ## Production prompt
 
 ```text
-Use film-production as my director and production supervisor. Read the authorized film master, latest cut, change notes and project instructions. Preserve accepted story beats, performances and work in progress. Determine the authorized stage and produce its actual deliverables. Name each tool you will use, what it receives, what it produces and how you will verify the result. Build a continuous film with credible human behavior, distinct voices and original sound. Track every scene, spoken word, transition, shot, sound, asset and clearance. Spot background music, small physical sounds and intentional silence for every interval. Require evidence for the exact use of every script revision, line, translation, performance and asset. Hold affected work when evidence is missing. When teaching, demonstrate each craft with a worked shot, a practice variation, a repair and a way to check the result. Include environments, costumes, operating props, vehicles, weather, animals and consequences wherever the story calls for them. Verify the hardest acting, motion, effects and sound beats before scaling up. Check the cut at speed, muted, audio only and frame by frame where warranted. State exactly what you observed, what changed and what is still unproved. Deliver the next playable or readable artifact allowed by scope. Do not publish, spend money, train on private material or change permissions without authorization.
+Use film-production as my director and production supervisor. Read the authorized film master, latest cut, change notes and project instructions. Preserve accepted story beats, performances and work in progress. Determine the authorized stage and produce its actual deliverables. Name each tool you will use, what it receives, what it produces and how you will verify the result. Build a continuous film with credible human behavior, distinct voices and original sound. Track every scene, spoken word, transition, shot, sound, asset and clearance. Spot background music, small physical sounds and intentional silence for every interval. Require evidence for the exact use of every script revision, line, translation, performance and asset. Hold affected work when evidence is missing. Build character arcs through visible choices and track how every scene changes the next. When teaching, demonstrate each craft with a worked shot, a practice variation, a repair and a way to check the result. Include environments, costumes, operating props, vehicles, weather, animals and consequences wherever the story calls for them. Verify the hardest acting, motion, effects and sound beats before scaling up. When resuming, reconcile verified frames with current inputs before scheduling any work. Check the cut at speed, muted, audio only and frame by frame where warranted. State exactly what you observed, what changed and what is still unproved. Deliver the next playable or readable artifact allowed by scope. Do not publish, spend money, train on private material or change permissions without authorization.
 ```
 
 ## 1. Establish scope and evidence
@@ -75,6 +75,13 @@ Apply this production rule at intake, before each new use and again at delivery.
 4. Chart geography, travel time, weather, damage, costume, knowledge, screen direction and prop custody. For each cut identify the unanswered question, eyeline or motion, outgoing sound and first meaningful detail of the incoming frame. Establish a new axis before reversing it. Show a visible reason for any time jump.
 5. Assign stable scene, shot and utterance IDs. Use integer frames and inclusive in, exclusive out. Check that contiguous intervals cover the film once. Budget overlaps explicitly. Reconcile screen time against story clocks and explain ellipses. Time a table read in each language, then a full animatic with room tone, temp effects, title and end cards.
 
+### Build the story from a choice
+
+- Give the audience a concrete question, a reason to care now and two plausible outcomes with different costs. Show the protagonist solving an ordinary problem with a habit that will later fail. Let the opposition protect something a reasonable person could value.
+- Work backward from the final action. Plant the ability, relationship, rule and price it requires. Test the rule on a small consequence before relying on it at scale. Make a reversal change what an earlier detail meant. Pay off the central choice before introducing an open question.
+- For every scene record whose plan drives it, the tactic, resistance, new information, decision, cost and what becomes possible next. Track what each person and the audience know separately. Remove a scene in a paper edit. If no later decision changes, combine it with another beat or give it a consequence.
+- Read the scenes straight through. Swap two speakers' lines as a diagnostic. If they still fit, change the tactic, rhythm or withheld fact in a proposed revision. Test the silent cut with a fresh viewer before explaining the story. Record their actual reading.
+
 ## 3. Cast and direct people
 
 - Design identity sheets with age, scale, proportions, posture, voice, gaze, asymmetry, habitual gesture, relationship to touch and change under stress. Include extras, offscreen voices, children, machines and crowd reactions. Respect performer consent, access needs and age-appropriate direction.
@@ -84,6 +91,13 @@ Apply this production rule at intake, before each new use and again at delivery.
 - For reach, grip, lift and release show target acquisition, approach, finger preshape, first contact, compression, resistance, counterforce and recoil. Test both hands from the reverse angle. Clothing, hair and attached loads follow acceleration with distinct lag. For impact trace force through the body into support and environment. Stage dangerous action with qualified professionals or simulation.
 - Lock a licensed, consented voice per role and locale. Never assume permission for cloning, reuse or training. Label each take with speaker, cue, language, intent, breath, overlap, pronunciation and exact audio in/out. Derive mouth timing from that take. Check closures, teeth and lip contact, rounded vowels, tongue placement, coarticulation and return to rest. Avoid amplitude-only jaw motion.
 - Adapt each dub for meaning, register and breath. Record at natural speed. Compare with a fluent listener. Reanimate visible mouth and facial timing per language when needed. Preserve reaction cuts and sync to physical events. Track ADR, pickups, accessibility captions and inconsistencies.
+
+### Build a character an actor can play
+
+1. Give each principal a past event, the rule they learned from it, a useful skill, a contradiction, a private desire and a limit. Express the history in an observable action. Mark proposed history separately from the approved script. Give supporting roles a task that continues outside the frame.
+2. For each key relationship, specify what each person wants from the other, what they withhold, who has leverage and which action shifts it. Stage an early behavior, a costly variation and a final echo. Let a character resist change if the cost of staying the same is visible.
+3. Connect design to performance. Lock scale, silhouette, facial landmarks, garment construction, repairs, handedness and voice. Record injury, fatigue, wetness and prop custody at every cut. Direct the same request in private, in public and under pressure. Check the listener's change before the reply.
+4. For photographic work, test an ungraded head turn, dialogue in each locale, an uncut walk through a turn and stop, a sprint with recovery, a loaded grip and the hardest interaction. Inspect a clean wide and delivery close-up. Diagnose performance, deformation, contact or shading separately. Hold expansion where a flaw survives normal playback.
 
 ### Word and performance pass
 
@@ -120,9 +134,20 @@ Run the cut once without score. Mark the exact frame a character learns somethin
 
 ## 5. Produce under real limits
 
-- Reuse approved tools, versions, isolation, resource guards and formatting. Check available memory, storage, render cost and competing work. Estimate from representative frames, include language variants, effects, cache, handles and retakes, and label estimates. Respect heat, memory and job limits. If sensors or protections fail, stop affected work safely and retain checkpoints.
-- Keep the previous accepted cut immutable. Render to versioned paths with frame manifests, settings, input digests, resumable chunks and atomic completion. Validate decoded outputs, dimensions, cadence, expected IDs, missing or duplicate frames, audio sample counts, subtitles and first/last frame. Never equate a successful wrapper exit with a complete cut.
-- Screen continuously, then muted for motivation and geography, audio only for intelligibility and perspective, then frame step contacts, fast cuts, sync and composites. Log defects by timecode, severity, owner and retest. Recheck both neighbors and derivative exports after a repair. An unseen cut or unheard track stays unreviewed.
+### Resume a render
+
+1. **Inspect before starting.** Resolve the approved revision, active worker, lock, output paths and last committed frame records. If a worker is active, observe it. If ownership is unclear, hold the queue. Never start a competing job, clear a lock on age alone or interrupt unrelated work.
+2. **Identify reusable work.** Use the project's frame manifest. Freeze the expected IDs for each shot, pass and picture variant, including handles. Key each ID to the inputs that affect it, including scene and asset versions, camera, animation, simulation state, time mapping, seed, renderer, settings, resolution and colour pipeline. Keep preview and final keys separate. Share unchanged picture across languages only when timing, visible performance, text and all other picture inputs match and reuse is permitted.
+3. **Reconcile once.** Compare every expected ID with a trusted completion record for that key and the current output digest. Reuse matching bytes already decoded and checked. Recover an orphan only with independent input provenance and fresh validation. Queue gaps, corrupt files and changed dependencies. Keep active files out of the queue. Never infer completion from the highest filename, file size or process exit.
+4. **Schedule only the gaps.** Group adjacent pending IDs by scene and settings. Convert each `[start, stop)` to start through stop minus one for inclusive tools. Reuse a warm worker within the measured memory budget. For stateful effects, restore a compatible bake or replay from a verified earlier state with preroll. Include temporal dependencies around repairs. Write only the needed outputs.
+5. **Commit each frame.** Use a unique staging path on the destination filesystem. After close, fully decode and check ID, dimensions, format and required channels. Hash the bytes, atomically promote to a new version, then atomically record the key and digest. Preserve the accepted cut. On interruption, reconcile again. Cap retries and isolate repeat failures with the last error.
+6. **Respect resource guards.** Check headroom before scene builds, bakes, renders and assembly. Follow project limits for RAM, VRAM, heat, disk, job count and priority. Pause dispatch on pressure. Resume only after the configured recovery margin and stable interval. Stop affected work safely if a required guard fails. Preserve checkpoints. Never trade away quality, disable protections or start paid workers to meet an estimate.
+
+### Measure and review
+
+- Compare the same representative frames and moving segment at locked delivery settings. Measure startup, warm render, validation, peak memory and elapsed time separately. Test one change at a time. Reject speed gains that introduce flicker, noise, missing passes or continuity errors.
+- Report verified unique frames, pending ranges, active work, blocked work and replacements without double counting. Estimate remaining time by shot class from observed throughput, including startup, retries and planned retakes. Separate unknown pauses and postproduction. See the optional restart exercise in `docs/film-production-tools.md` when available.
+- Before assembly verify exact coverage once per expected ID, cadence, handles, first and last frames, audio sample counts and subtitles. Screen continuously, then muted, audio only and frame by frame at contacts, cuts and repairs. Check both neighbors and derivative exports. Log defects by timecode, severity, owner and retest. An unseen cut or unheard track stays unreviewed.
 
 ## 6. Clear and deliver
 

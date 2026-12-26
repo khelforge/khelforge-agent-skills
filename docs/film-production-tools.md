@@ -36,6 +36,24 @@ Start with the existing versions. Check a feature on the installed build before 
 
 **Dialogue exercise.** Record two authorized readings of “Take it.” In one she orders, in the other she almost apologizes. Keep the listener reaching. Mark the actual stressed syllable and the delay before the swimmer responds. Use the take that changes what the swimmer does. Test the silent version. For a dub, translate intention, give the performer a natural breath and measure that new take. A twelve-frame overrun costs half a second here. Try a pickup or an earlier offscreen entry before moving the splash.
 
+### Write a character through three decisions
+
+**First pass.** The pilot is brave. She throws a sling. That description gives the actor little to play. Give her a reason to wait and a visible way to change her mind.
+
+**Proposed backstory.** As a child she learned the three taps from her father by knocking on opposite sides of a cabin wall. She always answered before he finished. Now she trains deckhands to wait for confirmation. She breaks her own rule only for him.
+
+1. **Plant the habit.** At the berth, let her correct a trainee who casts too soon. An old recording plays the first two taps. Her knuckles answer before the third. Keep her hand and the trainee in one composition. Test whether the audience recognizes that she made an exception.
+2. **Force the choice.** In the rescue, the first two taps come from astern. She lifts her knuckles to answer. The stranger's hand slips. She opens the same fingers and casts forward. Play the scene once with the pilot staring at the swimmer throughout. Compare which take reveals what she might lose.
+3. **Show the cost.** Once the swimmer has the sling, let the trainee reach for the empty hook. The pilot taps the rail and waits. Stay on the listening pair. The throw resolves the immediate rescue. Leave the source of the taps unconfirmed unless the larger story earns another answer.
+
+Keep the setup and consequence outside the six-second action insert. Write a second version from the trainee's point of view. The trainee can see the pilot hesitate but cannot know who taught her the signal. Remove any line that gives the trainee that knowledge. Ask a fresh viewer what the pilot expected, when she decided and what she gave up. A confused answer points to the missing beat.
+
+### Carry a performance into a second language
+
+Try the original practice line “Take it.” Mark the push on “Take”, the release into “it” and where the swimmer begins to reach. Compare a tentative Hindi read of “पकड़ो” with a fluent performer. Check the opening lip closure against that recording. Preserve the instant the listener understands the command. Let the language change the face timing.
+
+Give each spoken token its own row with cue ID, locale, take, ordinal, word, source sample interval, stress, breath, visible mouth event, listener response and caption ID. Keep stage directions separate. Leave unheard positions blank. At 48 kHz and 24 fps, a hypothetical interval `[4000, 8500)` from the common zero overlaps picture frames 2, 3 and 4. Round the in down and out up for review. Preserve the original sample positions. Test the first and last consonants, hand release, response and caption together at speed.
+
 ## 2. Direct the body and face
 
 1. Model in metres. Match deck height to the pilot's actual reach. Mark the loaded foot, free foot, wrist, sling grip and gaze target. For motion capture, verify permission, source axes, rest pose, unit conversion, root path and sample rate. Retarget hips before extremities. Bake a copy for corrections.
@@ -107,6 +125,69 @@ For the control, parent the marker to the moving deck and leave the local positi
 | A crowd feels copied | Compare silhouettes and response times | Change initial activity, sightlines, gait phase, clothing and paths in the foreground |
 
 **Second effects exercise.** A storm tears a fictional sail away. Build the tension before the seam gives. Pin cloth at actual fittings, pre-roll under gravity, release the seam progressively, then let pressure fall. Use a simplified collision hull. Add fibre motion, rain shedding and the shadow sweep only after cloth timing works. Change wind direction and reproduce the test. Breaking the same edge at the same time regardless of load deserves investigation.
+
+### Resume after an interrupted render
+
+**Start at the cut.** The sail tears in the wide. The next reverse angle uses the intact cloth cache. Compare the last wide frame and first reverse with handles, including the rail shadow, wet fibres, reflections and the sound of the flapping cloth. Match the collision shape to the visible hull. Correct the shared cache and find every shot that reads the changed state. A close-up may still reflect it. Keep an unrelated take. Preview the transition in motion before rendering final replacements.
+
+**Plan one pass.** In the private project, use the approved queue and its manifest first. The following read-only Python 3.11+ example shows how to reconcile a trusted, idle PNG sequence. Adapt the reader to the existing naming and records. Never rename production files to fit the example.
+
+- In a trusted sequence directory, use an independent current plan `expected.json` with integer `first`, exclusive `stop` and ordered `keys`, one distinct lowercase SHA-256 hex digest per frame. Derive each key from the frame ID, shot, pass, picture variant and its current render inputs in a stable serialization. Include dependency digests and temporal neighbors that affect the pixels. Exclude unrelated changes such as a new mix on a textless shot.
+- For frame 48, pair `000048.png` with `000048.ok`. The completion record contains two space-separated fields, the original input key and the SHA-256 digest of the finished PNG. Only a trusted worker that fully decoded and checked the rendered frame may commit this record. Never generate records from a directory listing. Keep versions separate and inspect ambiguous duplicates before planning.
+- Run the example in that directory. A bad plan or unreadable storage stops planning. A missing or invalid receipt leaves its frame pending. Review pending IDs for recoverable outputs and active work before dispatch. This example reads local files and prints a plan. It neither launches a renderer nor establishes visual approval.
+
+```python
+import hashlib
+import json
+import re
+from pathlib import Path
+
+plan = json.loads(Path("expected.json").read_text(encoding="utf-8"))
+first, stop, keys = plan["first"], plan["stop"], plan["keys"]
+if not (
+    type(first) is int
+    and type(stop) is int
+    and 0 <= first < stop
+    and isinstance(keys, list)
+    and len(keys) == stop - first
+    and all(isinstance(k, str) and re.fullmatch("[0-9a-f]{64}", k) for k in keys)
+    and len(set(keys)) == len(keys)
+):
+    raise ValueError("Invalid frame plan")
+
+
+def reusable(frame, key):
+    image = Path(f"{frame:06d}.png")
+    record = image.with_suffix(".ok")
+    try:
+        fields = record.read_bytes().split()
+        if len(fields) != 2 or fields[0] != key.encode() or not image.stat().st_size:
+            return False
+        with image.open("rb") as source:
+            digest = hashlib.file_digest(source, "sha256").hexdigest()
+        return fields[1] == digest.encode()
+    except FileNotFoundError:
+        return False
+
+
+ranges = []
+verified = 0
+for frame, key in enumerate(keys, first):
+    if reusable(frame, key):
+        verified += 1
+    elif ranges and ranges[-1][1] == frame:
+        ranges[-1][1] += 1
+    else:
+        ranges.append([frame, frame + 1])
+
+print(json.dumps({"verified": verified, "pending_ranges": ranges}))
+```
+
+**Rehearse a crash.** In a disposable eight-frame sequence `[48, 56)`, leave 49 absent, truncate 50, change the planned lighting key for 53 and leave 55 with only a temporary file. Expect four verified frames and pending ranges `[[49, 51], [53, 54], [55, 56]]`. An inclusive renderer needs 49–50, 53 and 55. Complete those four in staging, validate, then reconcile the candidate again. Expect eight verified and no pending frames. Repeat without edits and expect zero render calls. Keep the last accepted sequence selectable throughout.
+
+**Measure the saving.** Log cold load, warm frame times, validation and peak memory on the same host. Compare complete restart and selective repair at identical settings. Count frames skipped separately from wall time saved. If warmed workers retain too much memory, shorten batches or unload at a safe boundary. Check resource headroom before scene building, baking, rendering and assembly. Keep measured waits separate from failed attempts.
+
+**Review the cut.** Confirm the last good frame and both neighbors after a stop. Compare repaired ranges with the reference at delivery size, then loop their boundaries at speed. Require matching handles and cache history before using nonconsecutive frames from a simulation. Roll back by selecting the previous verified cut with its matching mix, captions and rights records.
 
 ## 6. Hear the small decisions
 

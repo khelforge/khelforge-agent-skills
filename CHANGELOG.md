@@ -2,7 +2,8 @@
 
 ## Unreleased
 
-- Add film-production with a production prompt, practical filmmaking and VFX lessons, tool selection, mandatory rights review and local delivery checks.
+- Add film-production with a production prompt, character and story exercises, practical filmmaking and VFX lessons, tool selection, mandatory rights review and local delivery checks.
+- Teach selective render recovery with a read-only Python example for checking frame records and planning missing ranges.
 
 ## 0.1.0 (release candidate)
 

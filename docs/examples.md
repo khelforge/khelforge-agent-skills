@@ -16,6 +16,16 @@ Use these prompts in an authorized disposable repository. Request the named inst
 
 Expect a half-second timing conflict, a manual transcript and a performance check against the recorded take. Preserve the closing gesture and the platform contact. Test a natural retake or a motivated cutaway within the existing duration before proposing any timeline change. Identify the affected face pass, listener, captions, sound and exports. No installation is necessary for the plan. See the [tool guide](film-production-tools.md) for handoffs and local checks.
 
+### Story and render exercises
+
+> A pilot can answer a familiar distress call or throw the only sling to a stranger. Develop the pilot and a witness. Show how to make the decision readable without narration. Keep the draft private.
+
+Expect a specific learned habit, competing duties, an action with a cost and a consequence the witness can see. Keep the witness's knowledge distinct. Request an actual viewer response before claiming the choice reads clearly.
+
+> An idle shared picture sequence covers frames `[40, 52)`. All records match except missing 41, truncated 42, unverified 47 and a bake change limited to 48 and 49. Two cleared dubs have identical pictures. The thermal guard is blocking new work. Plan only.
+
+Expect seven reusable frames, five pending and zero launches. Once safe, the inclusive ranges are 41–42 and 47–49, once across both dubs. Recheck dependencies and worker ownership. If a visible face pass changes, separate the affected pictures. Try the [restart exercise](film-production-tools.md#resume-after-an-interrupted-render).
+
 ### General smoke test
 
 For a read-only smoke test, ask the client to invoke evidence-review and review a small sample diff without running commands or editing files. Check the client actually loaded the skill. Then confirm it reports missing evidence instead of fabricating tests. These are evaluation scenarios, not recorded test results.
