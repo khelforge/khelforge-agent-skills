@@ -1,0 +1,151 @@
+---
+name: film-production
+description: Teach, plan, make or review an original narrative film from screenplay through delivery. Use for film bibles, cinematic 3D or live action, multilingual performance, physically grounded motion, VFX, score, editorial continuity, clearances and YouTube release. Adapt to the authorized stage.
+license: MIT
+---
+
+# Film production
+
+Make the audience understand a decision before spending a frame on its consequences. Work from the supplied private film master. This workflow is reusable. Keep all scripts, likenesses, footage, takes, workstation details and rights evidence inside the authorized private project.
+
+## Production prompt
+
+```text
+Use film-production as my director and production supervisor. Read the authorized film master, latest cut, change notes and project instructions. Preserve accepted story beats, performances and work in progress. Determine the authorized stage and produce its actual deliverables. Name each tool you will use, what it receives, what it produces and how you will verify the result. Build a continuous film with credible human behavior, distinct voices and original sound. Track every scene, spoken word, transition, shot, sound, asset and clearance. Spot background music, small physical sounds and intentional silence for every interval. Require evidence for the exact use of every script revision, line, translation, performance and asset. Hold affected work when evidence is missing. When teaching, demonstrate each craft with a worked shot, a practice variation, a repair and a way to check the result. Include environments, costumes, operating props, vehicles, weather, animals and consequences wherever the story calls for them. Verify the hardest acting, motion, effects and sound beats before scaling up. Check the cut at speed, muted, audio only and frame by frame where warranted. State exactly what you observed, what changed and what is still unproved. Deliver the next playable or readable artifact allowed by scope. Do not publish, spend money, train on private material or change permissions without authorization.
+```
+
+## 1. Establish scope and evidence
+
+- Resolve the project root, film master, current brief, approved exceptions, release owner, maximum running time including credits, frame rate, languages, delivery formats and permitted actions. Separate writing, development, prototype, full production, external transfers and release. Respect active jobs. A request for the script alone ends with a complete script.
+- Try a user-specified path first. If given a project folder, check its private docs for a single clearly matching film master. Resolve conflicting versions by evidence. Ask only if an unresolved conflict changes the work. If starting from zero, mark choices as proposals and produce the requested original material.
+- Keep one private master with a revision record. For each item use proposed, built, observed, approved or blocked and attach the relevant source, version, cut time, test or decision. A green command establishes only what it measured. Preserve prior accepted work and recheck dependants of changed items.
+- Use original people, fictional worlds and distinct designs. Translate style references into craft attributes such as scale, dramatic restraint and coherent light. Never import another production's characters, signature shots, branding, music or recordings as shortcuts.
+
+### Choose tools by task
+
+Start with the approved project pipeline. The examples below are alternatives where relevant. Reading this workflow requires no media installation. Inventory only the tools needed now. Record versions, local availability, rights, inputs, outputs and one representative check. Treat an untested feature as unverified. Ask before any unapproved install, paid job or external transfer. When a tool is missing, continue independent work and flag the exact affected deliverable.
+
+| Task | Example tools | Handoff and acceptance |
+| --- | --- | --- |
+| Script, continuity, rights | Markdown, CSV, Git for approved text | One master plus cue, shot and rights records. Check IDs, versions and time budgets. Keep restricted files private. |
+| Boards and pacing | Blender cameras, Kdenlive proxies | Time a continuous rough cut with temporary sound. Keep the working frame rate and mark temporary assets. |
+| Cast and wardrobe | MPFB, Blender sculpting, materials, hair and cloth | Save a rigged character with licensed inputs. Test skin, clothing, eyes and hair in motion under neutral light. |
+| Body and hand acting | Rigify or existing armature, BVH motion, Blender constraints | Retarget to actual proportions. Verify planted feet, balance and loaded grips against the moving support. |
+| Dialogue and dubs | Microphone and Ardour, or authorized Qwen VoiceDesign and Chatterbox models | Keep one approved identity per role and one WAV per take and language. Review pronunciation, breath and intent. |
+| Facial acting and captions | Blender shape keys, Whisper or faster-whisper, Kdenlive | Correct the transcript and time mouth shapes to each take. Export reviewed captions separately. Recognition cannot prove lip sync. |
+| Sets, vehicles and wildlife | Blender geometry, Geometry Nodes, armatures and constraints | Instance distant details. Rig moving parts and hero creatures. Test contact, wheel rotation, glass, doors and wind across cuts. |
+| Effects | Blender cloth, rigid bodies, fluid and particle systems | Bake versioned caches. Check collisions, scale, secondary motion, damage and settling through the next cut. |
+| Light and picture | Blender viewport or EEVEE for layout, Cycles for finals, OptiX on tested hardware | Inspect a representative frame and a moving segment. Keep resumable image sequences with approved colour treatment. |
+| Composite and grade | Blender Compositor, OpenEXR, project colour configuration | Preserve linear passes where needed. Check edges, flicker, skin and shadows after the intended display transform. |
+| Music, Foley and mix | Ardour, Audacity, cleared instruments and samples | Compose original cues, edit clean sources and deliver separate aligned stems. Check speech and intentional silence on actual playback. |
+| Edit and delivery | Kdenlive, FFmpeg, ffprobe | Relink full-resolution sources. Inspect streams and timestamps, decode all required tracks, then watch each finished version. |
+| Release | Rights ledger, checksums, destination review tools | Match approvals to final files. Use YouTube Studio only for authorized actions. Inspect the actual delivered tracks and captions. |
+
+When a take changes, review the mouth pass, listener, captions and mix for that language. When a cut length changes, recheck both adjoining shots, downstream timing, effects, music, credits and exports. Keep verified unrelated work.
+
+### Teach through a working shot
+
+When asked to teach, use the requested craft level and build one continuous scene in stages. For every lesson show the intended audience reaction, prerequisites, tool choices, exact operations, a worked example, a variation for practice, a common failure, a repair and a review test. Explain why the change works. Supply a readable exercise or a playable result as authorized. Compare the same frames before and after. Do not assume learning or approval from an example.
+
+**Practice scene at 24 fps.** A ferry pilot has room to rescue one swimmer. Her missing father taught her a three-tap signal. She hears it from the water behind the boat just as she reaches a stranger. She commits the only sling to the stranger. Work entirely in simulation for dangerous action.
+
+1. **Write and edit.** Draw the two sound sources and the exit on a plan. Cut three beats on a 144-frame timeline. Wide [0,48) establishes the swimmer and trailing wake. Close [48,96) starts on the pilot's hand as the taps pull her gaze aft. Over her shoulder [96,144) lets us see the sling land and her hand stay open. Carry the final tap across the cut. First try her saying “Take it.” Then test silence. Ask which version makes her decision clearer and whether a first viewer needs an earlier setup for the signal.
+2. **Direct the performance.** Put the sling pivot in the palm. Block the planted foot and moving deck first, then hips, reaching shoulder and individual fingers. Match object and hand transforms on release, preserve momentum and animate the lighter returning arm. Track the sole in deck space. A fixed foot in world space slides on a pitching boat. Compare at speed and from the side.
+3. **Build the effect.** Solve the landing point with a proxy surface before adding spray. Animate displacement from first contact, carry the ring on the current, then add directional droplets, fine mist, local foam and wetness. Cache each dependency with handles outside the cut. Keep the passing rail in front, and put the sling's reflection, occlusion and contact in the water render. If the ring floats, inspect surface height and contact shadows before increasing splash size.
+4. **Integrate the shot.** Render a low-resolution beauty and diagnostic layers. Inspect the silhouette without motion blur. Compare a clean plate or base render with the composite. Restore matched shutter, defocus and grain once. Check a high-contrast edge against light and dark backgrounds. Solo the taps and impact before adding engine and score. If the rescue reads only with music, restage the hand and eyeline.
+5. **Prove transfer.** Repeat with the boat turning and a longer dub. Preserve the choice, re-evaluate contact, world velocity, reflection, wind and sound direction. Supply a timecoded correction and list what remains blocked. An unresolved dub grant stops that use. Continue with an authorized silent version if within scope.
+
+For a longer walkthrough, read `docs/film-production-tools.md` in the collection or the separate guide supplied by the user when available. The exercise above also works with this file alone.
+
+### Mandatory rights review
+
+Apply this production rule at intake, before each new use and again at delivery. The MIT notice covers reusable repository material. It grants no permission over a separate film. Keep private works and agreements out of shared prompts, public examples and test fixtures.
+
+1. **Freeze the writing.** Give the premise, treatment, sources, screenplay, scene revisions, dialogue, improvisations, lyric sheets, translations, subtitles, dub scripts, title cards and promotional copy stable IDs and version digests. Record the actual author, adapter, contributor, source, human edits and any model, terms and input provenance. Leave unknowns explicit. Map every line in every language to evidence. One documented grant may cover many IDs when its scope does. Do not assume exclusive ownership, registration or copyright in each phrase.
+2. **Trace permission.** Link every element to an evidenced basis for the precise use, such as documented original creation with chain of title, a signed agreement, applicable licence or verified public-domain basis. Check adaptation, translation, performance, recording, editing, accessibility, sync, promotion, platforms, commercial use, territories, duration, credit, payment conditions and permitted redistribution. Request qualified review where the basis is uncertain. Never sign, certify or invent permission.
+3. **Separate layers.** Track performance, likeness, voice reference, synthetic recreation, training and reuse separately. Check guardians and locations where relevant. Separate lyrics, melody, arrangement, performers, samples and master recording. Audit footage, motion, characters, textures, fonts, marks, tools, weights and model outputs. Preserve restrictions, attribution and required notices in the actual deliverable.
+4. **Decide by use.** Record item ID, revision, locale, grant ID, scope, private evidence reference, reviewer, review date, expiry, required obligations, affected outputs and decision. Missing, expired, disputed, changed or out-of-scope evidence means HOLD for the affected use. Exclude or replace the material, then recheck every derivative. Continue independent authorized work. A credit, receipt, platform check or AI output alone cannot resolve a gap.
+5. **Check both directions.** From each locked export walk back to its used items and grants. From a changed line walk forward through recordings, face passes, subtitles, promos and archived cuts. Require documented clearance of every included use and separate owner approval of the exact delivery. A missing ledger or a blank entry cannot pass. Keep evidence private even after release.
+
+## 2. Write a film that can be cut
+
+1. State the dramatic question, personal need, opposing belief, deadline, irreversible choice and price. Give each major character a private objective, blind spot and an action that changes the outcome. Limit the audience to information earned on screen.
+2. Start with a physical event that matters. Integrate creator credit and purpose into the action. Map every setup to a payoff, every rule to an observable test and every revelation to an earlier clue. Resolve this installment before inviting the next. Credits and required notices consume screen time.
+3. Write every scene in full. Record place, time, incoming action, specific obstacle, dialogue and silence, listener behavior, turn, outgoing motion or sound and next location. Read it aloud. Cut explanations already conveyed by blocking. Distinguish a laugh of fear from a gag that cancels grief.
+4. Chart geography, travel time, weather, damage, costume, knowledge, screen direction and prop custody. For each cut identify the unanswered question, eyeline or motion, outgoing sound and first meaningful detail of the incoming frame. Establish a new axis before reversing it. Show a visible reason for any time jump.
+5. Assign stable scene, shot and utterance IDs. Use integer frames and inclusive in, exclusive out. Check that contiguous intervals cover the film once. Budget overlaps explicitly. Reconcile screen time against story clocks and explain ellipses. Time a table read in each language, then a full animatic with room tone, temp effects, title and end cards.
+
+## 3. Cast and direct people
+
+- Design identity sheets with age, scale, proportions, posture, voice, gaze, asymmetry, habitual gesture, relationship to touch and change under stress. Include extras, offscreen voices, children, machines and crowd reactions. Respect performer consent, access needs and age-appropriate direction.
+- Review the same face in front, profile, three-quarter, movement and neutral light. Check skull and jaw landmarks, eyelid contact, gaze convergence, wet line, tear ducts, teeth, tongue, skin variation, hair roots, brows and cloth fit. Use scale-correct light transport and varied roughness. Preserve real texture through grading. Reject plastic highlights, floating hair, doubled eye rotations, face drift or emotion read backwards.
+- Test a thought before a line, interruption, swallow, listening hold and a restrained emotion change. Let gaze, breath, shoulders and hands react to information. Animate the listener. Time purposeful stillness. Capture authorized body and face reference where useful. Retarget to actual limb lengths, then correct contacts and silhouette by hand.
+- Block walking from rest through acceleration, turns, changes in grade, stop and recovery. Track planted heel, ball and toe in world space or the moving support's space. Check pelvis travel, loaded knee, push-off, weight shift, counter-rotation and asymmetry. For a sprint show lean, acceleration, flight when appropriate, braking steps, sweat, exertion and settling. Do not accelerate a walk loop to fake a run.
+- For reach, grip, lift and release show target acquisition, approach, finger preshape, first contact, compression, resistance, counterforce and recoil. Test both hands from the reverse angle. Clothing, hair and attached loads follow acceleration with distinct lag. For impact trace force through the body into support and environment. Stage dangerous action with qualified professionals or simulation.
+- Lock a licensed, consented voice per role and locale. Never assume permission for cloning, reuse or training. Label each take with speaker, cue, language, intent, breath, overlap, pronunciation and exact audio in/out. Derive mouth timing from that take. Check closures, teeth and lip contact, rounded vowels, tongue placement, coarticulation and return to rest. Avoid amplitude-only jaw motion.
+- Adapt each dub for meaning, register and breath. Record at natural speed. Compare with a fluent listener. Reanimate visible mouth and facial timing per language when needed. Preserve reaction cuts and sync to physical events. Track ADR, pickups, accessibility captions and inconsistencies.
+
+### Word and performance pass
+
+1. Read each exchange aloud. Write what the speaker wants, the tactic of each phrase, what the listener hears and the precise beat that changes the scene. Replace repeated exposition with a decision or a visible piece of business. Preserve approved wording. Submit meaning changes as a separate revision.
+2. Assign a stable turn ID. Index each spoken token by locale, take and ordinal. Exclude stage directions. Mark stressed words, pauses, breaths and overlaps from the performance. Link each token to measured audio offsets and to visible mouth events when the face is seen. Do not distribute timing by character count or add a gesture to every syllable.
+3. Review visible consonants at speed and frame by frame. Compare anticipation, closure, release, cheek movement, jaw, tongue and the next vowel to the sound. Check the cut before and after each line. Mark offscreen words as such. Keep an edit log for lines that change, including dependent captions and reactions.
+4. Example record fields are turn, locale, token, ordinal, source take, measured sample in, sample out, frame range, visibility, mouth event, breath, listener, retake reason and reviewer. Keep unmeasured values empty. A line is ready only after a human checks intent, continuity and pronunciation.
+
+### World and action pass
+
+- Survey the route from one set to the next. Account for steepness, access, travel time, weather, power, sightlines, local work and daily routines. Give each home evidence of its occupants through repairs, furniture, tools and use. Let tailoring, repairs, material, space, dryness and transport distinguish incomes without reducing a person to a stereotype.
+- Define a state record for every interacting asset. Include user, visible side, starting pose, trigger, moving parts, resistance, contact, noise, final pose and next shot. Operate doors, handles, glass, curtains, switches and furniture in both directions. Verify reverse angles, reflections, locks and sounds on either side.
+- Give each vehicle a job, colour, size, turning path, drive type and sound. Show occupancy, door release, boarding, belt and seat movement, start, mirrors, steering, pedals, window operation, braking, stopping, exit and closure where motivated. Match tyre distance to rotation, load to suspension, and cabin sound to glass height. Track damage and wetness.
+- Anchor distant action in real terrain. Set wind, current, sea state, rain, drainage, cloud, light and time together. Place grass, trees and debris where they could grow or settle. Animate root-to-tip response, footsteps, spray, wakes and reflected light. Give animals species-specific contacts, flight, flock spacing, rest and responses. Avoid duplicated loops, unsafe live interaction and spectacle without narrative purpose.
+- For a fight or larger conflict, establish objectives, fronts, civilian routes, sightlines and a way out before the first collision. Track screen direction, moving surfaces, casualties, fatigue, force, vehicle counts and physical aftermath. Favor readable wide action and reactions over constant cutting. Use safe simulation or qualified stunt supervision. Return to the personal consequence.
+
+## 4. Photograph and finish
+
+- Establish the set in real units with blocking, exits and light sources. Record lens, sensor, height, axis, distance, focus, movement motivation, shutter, exposure and color transform. Use perspective, negative space, foreground and parallax for scale. Keep action legible in silhouette. Match rain, eye lights, shadows, reflections, wetness and depth across edits.
+- Budget one representative dialogue close-up, full-body movement and hardest layered effect before committing the sequence. Review in motion and at delivery crop. If human realism fails, isolate the failure and compare a corrected test with authorized performance capture or filmed plates before expanding scope.
+- Build reusable geometry and rigs with deformation correctives. Use true spatial staging for camera travel, anatomy and physical interaction. Avoid warping stills to simulate acting. Track versions for assets, tracking data, holdouts, set extensions, simulations, render layers and grades.
+- For each effect define cause, onset, scale reference, travel, contact, secondary response, residue and sound. Test collision, conservation of direction, gravity, water runoff, cloth settling, heat, light spill, motion blur at birth and death, contact shadows and occlusion. Cache approved simulations with handles. Compare adjoining shots for resets.
+- Composite in a known working space. Keep linear intermediates where applicable. Inspect masks, edges, black level, depth, lens match, denoise shimmer, clipped highlights and texture crawl. Apply one intended display transform. Review compressed dark gradients, subtitles and skin on a small display.
+- Design original motifs for competing ideas, then a cue sheet with entry, exit, perspective, instrumentation and silence. Separate dialogue, ADR, Foley, effects, atmospheres, music and music-and-effects exports. Time transient effects against visible impacts and plausible distance. Check dialogue on headphones, speakers, mono and quiet playback. Measure loudness and true peaks on final decodes. Keep an unclipped master.
+
+### Spot music and small sounds
+
+Run the cut once without score. Mark the exact frame a character learns something, then the frame the audience learns it. Decide whose point of view leads. Choose score, music in the scene, both, effects and dialogue only, or intentional silence for every interval. Split a shot when the decision changes. Background music earns its entry by changing the reading of a beat. Test an earlier entrance, a later entrance and no music at matched playback level.
+
+- Give each cue a purpose, in and out frames, source or motif, arrangement, perspective, transition, priority sound, allowed tail, stems, rights ID and reviewer. Keep music across a cut when the question continues. End it when the next sound must land alone. Track tails on returns, delays and the master bus too.
+- Map the small layers. Listen for lips, cloth, jewellery, soles, finger pressure, hinge, latch, window seals, glass, seat springs, motor load, distant traffic, insects, wind direction, room tone, reflections and the change across a threshold. Pick a lead and a supporting layer. Mute anything that competes without adding information.
+- In the ferry exercise let the motor carry the wide. Clear space for three taps by thinning its upper harmonics. Test an original low string entrance only after the fingers release. Compare it with water alone. If the cue announces the decision early or masks the tap, move the entrance or remove the part. Preserve the same story priority in each dub.
+- Route dialogue, breaths, Foley, backgrounds, hard effects, designed effects, source music, underscore and vocals separately where practical. Print aligned stems with documented shared effects and bus processing. Check the reconstructed mix, a dialogue-free international mix, mono, small speakers, captions, tails and the final compressed playback. Do not force every sound into every shot.
+
+## 5. Produce under real limits
+
+- Reuse approved tools, versions, isolation, resource guards and formatting. Check available memory, storage, render cost and competing work. Estimate from representative frames, include language variants, effects, cache, handles and retakes, and label estimates. Respect heat, memory and job limits. If sensors or protections fail, stop affected work safely and retain checkpoints.
+- Keep the previous accepted cut immutable. Render to versioned paths with frame manifests, settings, input digests, resumable chunks and atomic completion. Validate decoded outputs, dimensions, cadence, expected IDs, missing or duplicate frames, audio sample counts, subtitles and first/last frame. Never equate a successful wrapper exit with a complete cut.
+- Screen continuously, then muted for motivation and geography, audio only for intelligibility and perspective, then frame step contacts, fast cuts, sync and composites. Log defects by timecode, severity, owner and retest. Recheck both neighbors and derivative exports after a repair. An unseen cut or unheard track stays unreviewed.
+
+## 6. Clear and deliver
+
+1. Repeat the mandatory rights review for each export and promotion. Reconcile obligations against the final credits, description and file hashes. Hold unresolved uses and any cut with a blocking defect.
+2. After a replacement, invalidate affected caches, recheck neighboring cuts, update the manifest and screen the revised output.
+3. Prepare a textless picture master, each language master, synchronized captions including meaningful sounds, audio stems, accessible alternatives as agreed, credits, checksum manifest, poster, honest title, synopsis and trailer. Verify the destination's current official rules for eligibility, audience, synthetic disclosure, promotions, licensing and encoding. Never promise audience size or revenue.
+4. Distinguish local package, upload, visibility change and public release. Record approval for the exact target, versions and visibility. After authorized delivery, inspect actual playback, processing, sound, tracks, captions, credits, restrictions and links. Preserve the previous version. On a defect hold release, retain evidence and follow only authorized withdrawal or replacement steps.
+
+## 7. Prepare the private production book
+
+When a user asks for an entire film in one document, deliver one linked Markdown master containing the premise, spoiler-safe summary, full opening, every scene and dialogue, ending, credits, continuity rules, character and voice sheets, language cues, shot timing, camera, world, action, effects, score, delivery checks, rights matrix and a reusable continuation prompt. Mark missing media evidence explicitly. Put optional machine-readable ledgers beside it. Keep plot, specific lines and release records out of shared skill repositories.
+
+For local release candidates, separate the generic workflow from private work. Validate links, cue coverage, frame continuity, credits, safe archive paths, checksums and a clean extraction. A documentation release never implies a motion-picture release. State limitations of client discovery, media review, clearance and publication.
+
+## Review record
+
+| Unit | Minimum review evidence |
+| --- | --- |
+| Scene | Intent, obstacle, choice, cost, continuity in and out, timing |
+| Shot | Frame interval, lens and blocking, physical contacts, assets, dependencies, reference and reviewed result |
+| Line | Source text, dub, take and timing, acting beat, listener, mouth sync, caption, reviewer |
+| Sound | Start and end, music decision, perspective, priority, small details, tails, stems, grant, review |
+| Asset | Origin, rights evidence, consent, credit, affected outputs, decision |
+| Release | Build and hashes, language, inspections, missing evidence, authorized scope, recovery path |
+
+Close with the actual artifact, measured results, remaining risks and the next decision that requires the owner. Never describe a plan, still image, voice transcript or short test as a finished film.

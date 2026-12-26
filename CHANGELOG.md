@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add film-production with a production prompt, practical filmmaking and VFX lessons, tool selection, mandatory rights review and local delivery checks.
+
 ## 0.1.0 (release candidate)
 
 - Four reusable skills: evidence-review, regression-testing, failure-state-audit, safe-release.

@@ -1,6 +1,6 @@
 # Installation
 
-The four skills are plain Markdown instructions following the [Agent Skills specification](https://agentskills.io/specification). Review the source and choose a trusted revision before copying. No executable skill attachments or credentials are required.
+The skills are plain Markdown instructions following the [Agent Skills specification](https://agentskills.io/specification). Review the source and choose a trusted revision before copying. No executable skill attachments or credentials are required.
 
 ## Project installation
 
@@ -13,6 +13,8 @@ Download or clone this repository into a separate directory. In your target proj
 | Google Antigravity | `.agents/skills/` | [Antigravity skills](https://antigravity.google/docs/skills/) |
 
 Codex and Antigravity may share the same project directory. Install only once there. Claude Code uses a separate directory. Prefer project-local installation to avoid affecting unrelated projects.
+
+For film-production, the installed file includes a complete short exercise and tool map. To teach the extended workshop, also provide the [tool guide](film-production-tools.md) from the same revision as a separate reference. Keep the production master, media and rights records in your private workspace.
 
 ## Discovery and smoke test
 

@@ -1,0 +1,157 @@
+# Film production workshop
+
+Start with the [portable workflow](../skills/film-production/SKILL.md). These lessons use an original simulated ferry rescue. Each exercise changes the same short scene. Carry the best take forward. Keep a failed version for comparison. The point of the effect is to make the pilot's decision visible.
+
+**Teaching prompt**
+
+```text
+Use film-production to teach me this sequence at my current level. Choose the smallest exercise that exposes the hardest problem. Name the tool, input, exact steps, reason for each choice, output and review method. Show a failure, diagnose it, change one thing and compare the same frames at speed. Then give me a different condition that tests whether the fix generalizes. Use only authorized material and actions. Mark demonstrations, untested settings, human decisions and measured results separately. Make the private rights review part of every lesson.
+```
+
+## Choose a path
+
+| Job | Start with | Pass forward | If unavailable |
+| --- | --- | --- | --- |
+| Write or review | Private Markdown, CSV, timecoded notes | Scene, shot, line, sound and rights IDs | Read aloud and time a paper edit |
+| Plan | Blender viewport, Kdenlive proxy edit | Blocked cameras and a timed cut | Timed boards with temporary local sound |
+| Perform | Approved actors and reference, MPFB for a starting mesh, Rigify or the existing armature | Character, action, face and costume versions | Use scale proxies for staging. Leave acting unapproved |
+| Voice | Microphone into Ardour, Audacity for single edits | Dry WAV takes and corrected script | Local scratch read. Test a permitted model only with suitable identity and language rights |
+| Time speech | Manual waveform review, optional Whisper or faster-whisper | Corrected word cues, face keys and subtitles | Mark by ear with a fluent listener |
+| Simulate | Blender geometry, constraints, cloth, rigid bodies, fluid and particles | Scene in real units, baked caches and contact sheet | Animate a proxy collision to settle timing first |
+| Photograph | Blender tracking, EEVEE for layout, Cycles for final tests | Lens data, image sequences, beauty and useful passes | Reuse approved camera and renderer. Record limitations |
+| Composite | Blender Compositor and OpenEXR | Scene-linear comp, viewing transform and display reference | Use the project's existing managed compositor |
+| Score and mix | Ardour with cleared instruments, Audacity for cleanup | Full mix, music and effects, stems, cue sheet | Spot music on paper. Never substitute a commercial song |
+| Deliver | Kdenlive, FFmpeg, ffprobe | Checked masters, captions, hashes and review log | Hold missing exports and list the exact gap |
+
+Start with the existing versions. Check a feature on the installed build before relying on a menu name. New software, cloud transfer and paid compute require matching authority. A whole editing pipeline is unnecessary for a script review.
+
+## 1. Build the scene before the spectacle
+
+**Problem.** A ferry pilot recognizes a family signal behind her as a stranger reaches for the last rescue sling. One action must cost her something.
+
+1. Establish the three taps in an earlier, unhurried exchange. Show a specific answer in the pilot's hand. Hide the source during the rescue. If the pilot reacts without setup, the viewer has to guess what the taps mean.
+2. Draw the bow, pilot, rail, swimmer and second sound source. Put cameras on one side of the throw. The swimmer stays ahead on screen and the pilot must look back for the taps. Use a neutral wide to earn a reversal.
+3. Build a six-second sequence at 24 fps with three 48-frame shots. Label first frame zero and exclude each out frame. Cut on the pilot's attention, then on the release. Let the last tap decay into the throw. Keep handles outside editorial duration.
+4. Make a proxy edit with only motor, taps, breath and splash. Watch once muted. Can a new viewer point to both directions and name the risk? Listen without picture. Can they tell when she commits? If the geography fails, widen the first view before adding coverage.
+
+**Dialogue exercise.** Record two authorized readings of “Take it.” In one she orders, in the other she almost apologizes. Keep the listener reaching. Mark the actual stressed syllable and the delay before the swimmer responds. Use the take that changes what the swimmer does. Test the silent version. For a dub, translate intention, give the performer a natural breath and measure that new take. A twelve-frame overrun costs half a second here. Try a pickup or an earlier offscreen entry before moving the splash.
+
+## 2. Direct the body and face
+
+1. Model in metres. Match deck height to the pilot's actual reach. Mark the loaded foot, free foot, wrist, sling grip and gaze target. For motion capture, verify permission, source axes, rest pose, unit conversion, root path and sample rate. Retarget hips before extremities. Bake a copy for corrections.
+2. Block extremes with stepped keys. Shift weight over the support, rotate the pelvis, let the chest follow, then the shoulder, elbow and fingertips. Break simultaneous finger releases. The eyes catch the second sound while the shoulders still resist. At release match the sling's world transform and preserve its incoming velocity.
+3. In Blender parent a contact marker to the deck. Follow the heel and toe with separate markers. Pin only the part actually bearing weight. Animate the transition from heel to ball during push-off. View paths from above and from the side. A stiff knee suggests an unreachable target or wrong hip height. Fix reach before adding smoothing.
+4. Build a face test under broad neutral light, a grazing source and the intended light. Compare the neutral scan or approved design with a blink, jaw opening and cheek compression. Use asymmetric correctives on stretched eyelids, mouth corners, knuckles and knees. Fix scale, albedo, roughness and subsurface response before adding microdetail. Check peach fuzz, beard roots, wet eyes, tongue, gum line and fabric seams in moving close-up.
+5. Set line markers from the take. For a test phrase containing a visible lip closure, mark entry, sealed lips and release. Lead into the next vowel with cheeks and jaw. Check the result at speed with the other actor visible. If it feels mechanical, remove recurring beats, give a thought time to register and keep the listener alive.
+
+**Transfer.** Run down an incline, stop at the moving rail, catch a sleeve and kneel. Rebuild acceleration, foot flights, negative acceleration, support changes and fabric lag. Do a second take carrying weight. Compare paths and recovery time. A hand that opens while the load still hangs is a failed contact.
+
+### A measurable contact test
+
+In Blender's Python console or a text block in an authorized test scene, identify two objects with the exact names below. Place the origin of SoleContact at the planted point and Deck on the rigid support. Use unit scale for both and set one scene unit to one metre. Adjust the inclusive contact frames to the actual planted interval. The script reads evaluated transforms, changes the scene time temporarily and restores it. Use a disposable copy without frame-change side effects.
+
+```python
+import bpy
+
+scene = bpy.context.scene
+original = scene.frame_current, scene.frame_subframe
+points = []
+try:
+    for frame in range(12, 25):
+        scene.frame_set(frame)
+        graph = bpy.context.evaluated_depsgraph_get()
+        deck = bpy.data.objects["Deck"].evaluated_get(graph).matrix_world
+        sole = bpy.data.objects["SoleContact"].evaluated_get(graph).matrix_world
+        points.append((deck.inverted() @ sole).translation.copy())
+finally:
+    scene.frame_set(original[0], subframe=original[1])
+
+print("Maximum drift in scene units", max((p - points[0]).length for p in points))
+```
+
+For the control, parent the marker to the moving deck and leave the local position fixed. Repeat with 0.02 units of local sideways motion from frame 12 to 24. Expect near zero, then about 0.02. Choose a working tolerance from subject scale and projected image size. A constant gap above the deck can still give zero drift. Check contact height, shadow and visible skin or shoe deformation separately.
+
+## 3. Build a place that responds
+
+- Block the terminal, cabins and both shores at the right travel distance. Use one worn handle, a fresh repair, an expensive dry coat and a commuter drying shoes to establish different lives. Weathering follows use. Put water in seams and wear where a hand actually lands.
+- Instance distant grass with a density mask. Suppress growth on footpaths. Pin roots, vary the bend toward tips and run one gust through reeds, coat, mist and water with delays. Give a foreground gull its own rig. Anticipate takeoff, load the feet, drive down, then glide. Break crowd synchronization by giving each group a different sightline and response delay.
+- For the launch, separate hull, cabin door, latch, sliding glass, throttle and occupants. Place pivots on real hinges, constrain travel, stage fingertip pressure before movement and let the catch engage after compression. Automate cabin filtering as glass rises. Match the wake and motor load to acceleration and turns.
+- For a road variation, keep one vehicle identity, wheelbase, tyre radius, colour, seating chart and damage map. For rolling without slip use wheel angle in radians = signed travel along that wheel's path divided by rolling radius. Test straight travel first, then inside and outside wheels on a turn. Add suspension compression, body roll and seat response. A window that disappears in the reverse angle needs a shared controller across both shots.
+- For a simulated conflict, sketch the rescue lane, opposing forces and bystanders before close coverage. Block intent, evasion, apparent contact, recoil, recovery and changed ability to move. Reuse one master timeline for background positions and accumulating damage. Keep hazardous action virtual or under qualified supervision.
+
+## 4. Shoot and integrate the water
+
+**A. Camera and plate.** Start with a static proxy camera, then add a short motivated move. For authorized photographed footage, record sensor, focal length, shutter, focus, distortion reference, grey and chrome references, empty plate and scale measurements. Track fixed features at near and far depths. Exclude the moving sea. Undistort with overscan, solve, set floor and scale, project a test grid and compare corners and horizon over time. If features slide together, revisit camera motion. If only the edges swim, revisit distortion. Pure rotation gives weak depth information. Use surveyed geometry or a more suitable shot.
+
+**B. Surface and impact.** Separate long swells from short ripples. Establish the contact point on the displaced surface at the first touching frame. Align the simulation volume with real dimensions. Test one simplified rigid proxy and low-resolution water region with preroll. Adjust collision thickness and time resolution if fast objects leak. Drive the close splash from the approved impact motion. Blend its edges into the ocean without counting displacement twice.
+
+**C. Secondary motion.** Derive spray direction from the impact, wind and surface normal. Start larger droplets near the crown. Advect fine mist farther, decay foam along the wake and leave wet cloth darker after impact. Cache primary water, secondary droplets and wet masks by input revision. Render before, at and after contact, then the full move. Hide secondary layers to catch a floating object or an early splash.
+
+**D. Light transport.** Put the sling and water in a shared lighting test. Keep geometry present for reflections, refraction, shadow and indirect light even if split out of the camera view. Compare the combined result to separated layers before committing. Do not paste a duplicate shadow onto an already shadowed beauty pass. Test the leading edge and the hero skin in motion against the bright horizon.
+
+## 5. Composite, diagnose and repair
+
+1. **Build a reference.** Choose one frame with the sling over the sky, one crossing the rail and one at contact. Render a beauty, useful object mattes, motion or depth data if needed and a clean background with matching camera and shutter. Keep colour in a known scene-linear space and data channels as data. Inspect EXR channel names, range and alpha convention.
+2. **Assemble back to front.** Match the background plate to the working colour pipeline. Combine distant water, contact region and actor, then place rail holdouts and near spray at their real depths. Use a feathered edge only where optics justify it. Render transparent crossings together when a single depth value loses information. Check reflections behind translucent water and fine hair across the sky.
+3. **Inspect edges.** View alpha alone and over black, white and a saturated colour. When adjusting straight colour on a premultiplied element, unpremultiply safely where alpha is valid, correct and premultiply once. Use the correct alpha-over convention. Remove leaking background colour upstream. A blanket edge blur erodes the rope and hides the diagnosis.
+4. **Recreate the camera.** Match blur and focus once. Inspect rapidly entering and dying particles with shutter handles. End their contribution at the last valid position. Sudden moves to a hidden location can draw long streaks. Match distortion back to the original plate, crop overscan once and add only the grain the image lacks. Keep the linear master separate from the final display transform.
+5. **Prove the fix.** Wipe between the combined reference and the composite. Loop each cut with handles. Check mobile contrast, fine droplets, black levels, shimmer, texture crawl and skin. Temporarily disable denoise, motion blur and grade one at a time. Retain the cheapest fix that survives continuous playback. Recheck affected layers after relighting.
+
+| Visible fault | Isolate | Repair and retest |
+| --- | --- | --- |
+| Water looks miniature | Compare gravity, spray travel and horizon scale with a measured object | Correct units and timing before increasing detail |
+| Dust arrives before a break | Solo collider, fracture and emission frames | Drive emission from the first separation and test adjacent frames |
+| Impact lacks weight | Mute the hit and hide particles | Rework anticipation, support reaction and settling, then restore sound |
+| A flash sits on top of the image | Inspect nearby surfaces and eyes | Add an interactive source in 3D and check falloff, shadow and exposure recovery |
+| Rain crosses a roof | Solo depth groups and occluders | Stop emission or mask at the roof and carry runoff down the correct side |
+| A crowd feels copied | Compare silhouettes and response times | Change initial activity, sightlines, gait phase, clothing and paths in the foreground |
+
+**Second effects exercise.** A storm tears a fictional sail away. Build the tension before the seam gives. Pin cloth at actual fittings, pre-roll under gravity, release the seam progressively, then let pressure fall. Use a simplified collision hull. Add fibre motion, rain shedding and the shadow sweep only after cloth timing works. Change wind direction and reproduce the test. Breaking the same edge at the same time regardless of load deserves investigation.
+
+## 6. Hear the small decisions
+
+Start by spotting the cut without score. Create markers for each change of viewpoint. The following is a proposed edit, with frame zero at the start and exclusive ends.
+
+| Frames | Music decision | Lead sound and detail | Lesson |
+| --- | --- | --- | --- |
+| 0–48 | No music | Engine, intermittent hull slap, wet rope against paint | Establish distance and vessel speed |
+| 48–76 | No music | First two taps, nail on grip, sleeve resisting | Leave the taps just enough space to be recognized |
+| 76–96 | No music | Last tap, breath catching, motor still loaded | Let recognition arrive before the throw |
+| 96–120 | Test an original low string after release | Palm separates, rope pays out, final tap tail | Compare the entry with an unscored pass |
+| 120–144 | End the cue before contact | Short splash, then displaced water and the swimmer's breath | Keep the small human sound audible |
+
+1. Record or design separate local layers for body, surface and space. Automate dry and reflected sound with distance, viewpoint, shelter and glass. Join adjacent shots with continuous atmosphere unless subjective silence is intended. A cut does not reset the ocean.
+2. For hybrid orchestral rock, try a restrained acoustic texture for doubt, a low string answer after commitment and one electric accent only if the impact leaves space. Introduce a full kit later when the action earns it. Compose from new material with cleared performances. Keep dialogue consonants free by thinning the arrangement first.
+3. In Ardour group voices, breaths, Foley, backgrounds, effects, source music, score and vocals. Test the score at equal perceived level against the dry cut. Check small speakers, mono, full-range playback, both languages and a music-and-effects export. Make the visible contact the sync reference. Carry reverb across natural cuts but stop all sends and tails for absolute silence.
+4. For a quiet beat, solo the return tracks and listen before and after the boundary. At 24 fps and 48 kHz each frame spans 2,000 sample frames. Check a lossless print at sample precision and the decoded web copy by ear. Record codec padding or leakage separately. Confirm captions carry important offscreen signals without spoiling a reveal.
+
+## 7. Clear the exact use
+
+Make a private record for each asset or text revision. Example fields to copy into a private ledger follow.
+
+```csv
+item_id,version_digest,locale,source,creator,owner,grant_id,evidence_ref,allowed_use,territory,expiry,commercial,credit,obligations,used_in,reviewer,review_date,decision
+line-03-r2,,target,,,,,,translated rehearsal,,,,,,dub-take-02,,,HOLD
+```
+
+Try to clear a translated trailer from an agreement limited to a local table read. Find the exact wording that permits translation, recording, promotion and distribution. If a field cannot be supported, keep that use on hold. Check the translator's contributions, voice performance, score and master separately. A grant may cover a whole revision if that scope is documented. A changed word reopens the affected revision for review. Map every included item to the proposed export and check required notices on screen. Keep signed material and personal information private.
+
+Use the [WIPO filmmaking clearance guide](https://www.wipo.int/web-publications/rights-clearance-a-guide-for-independent-filmmakers/en/2-rights-clearance-from-idea-to-distribution.html) to prepare questions for the rights reviewer. Verify jurisdiction, actual agreements and current destination requirements. An agent records evidence and holds gaps open. Only authorized people can resolve disputed rights and approve delivery.
+
+## 8. Finish and check a local review copy
+
+Relink the full-resolution picture in Kdenlive. Check that the final frame, colour, captions, mix and titles survive the relink. Keep an immutable approved cut. Run these read-only commands from the folder containing a trusted local review copy that requires at least one video and one audio stream.
+
+```sh
+movie=./review.mp4
+ffprobe -v error -show_entries format=duration:stream=index,codec_type,codec_name,width,height,avg_frame_rate,sample_rate,channels:stream_tags=language -of json "$movie"
+ffmpeg -nostdin -v error -xerror -i "$movie" -map 0:v:0 -map 0:a:0 -f null -
+```
+
+Check each command's exit status. Inspect the JSON against the expected delivery record. The second command decodes the first video and first audio stream. It should fail on a missing required track. For a multilingual file repeat with each required audio index, such as `0:a:1` for the second audio stream. Inspect captions separately. These checks do not prove frame completeness, synchronization, intelligibility, rights or visual quality. Verify the frame manifest and screen the entire decoded film. Record the exact file digest and any defects. An upload needs its own authorization.
+
+## References
+
+- [MPFB documentation](https://static.makehumancommunity.org/mpfb/), [Blender motion import](https://docs.blender.org/manual/en/latest/files/import_export/bvh.html) and [Blender render passes](https://docs.blender.org/manual/en/latest/render/layers/passes.html)
+- [Kdenlive proxies](https://docs.kdenlive.org/en/project_and_asset_management/project_settings/proxy_settings.html), [subtitle editing](https://docs.kdenlive.org/en/effects_and_filters/subtitles.html) and [Ardour features](https://ardour.org/features.html)
+- [ffprobe](https://ffmpeg.org/ffprobe.html) and [FFmpeg stream selection](https://ffmpeg.org/ffmpeg.html)
