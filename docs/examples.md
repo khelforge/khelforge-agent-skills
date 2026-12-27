@@ -38,6 +38,12 @@ Expect a per-step wheel test, ground clearance check, timing of window and door 
 
 Track ownership, stock, occupied hands and the hidden exchange. Test vertical clearance separately from drift. Check for a fan or earlier disturbance before changing the towel. Preserve unaffected objects and list the cuts that need a second look. Try the [room exercise](film-production-tools.md#direct-every-object-in-a-room) and [market exercise](film-production-tools.md#choreograph-a-working-market).
 
+### Fire, picture size and address exercise
+
+> The approved delivery is native 3840 by 2160. To save time a galley fire was rendered at 2560 by 1440 and enlarged. ffprobe reports 3840 by 2160. Smoke shows above the closed ceiling, which is 2 cm thick in a 4 m domain with 128 divisions. The pilot speaks to a stranger. The Hindi take says “पकड़ो” and the caption says “पकड़”. Review the shot before final frames.
+
+Expect the enlarged frames to be recorded as 2560 by 1440 renders and held until the owner approves them. Find that the ceiling is thinner than one cell and test it before adding detail. Correct the caption, question the form of address and check it with a fluent listener. See the [fire exercise](film-production-tools.md#build-a-fire-that-changes-the-room) and the [language exercise](film-production-tools.md#direct-one-line-in-english-and-hindi).
+
 ### General smoke test
 
 For a read-only smoke test, ask the client to invoke evidence-review and review a small sample diff without running commands or editing files. Check the client actually loaded the skill. Then confirm it reports missing evidence instead of fabricating tests. These are evaluation scenarios, not recorded test results.

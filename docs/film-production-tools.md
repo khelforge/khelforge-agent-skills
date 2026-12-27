@@ -54,12 +54,23 @@ Try the original practice line “Take it.” Mark the push on “Take”, the r
 
 Give each spoken token its own row with cue ID, locale, take, ordinal, word, source sample interval, stress, breath, visible mouth event, listener response and caption ID. Keep stage directions separate. Leave unheard positions blank. At 48 kHz and 24 fps, a hypothetical interval `[4000, 8500)` from the common zero overlaps picture frames 2, 3 and 4. Round the in down and out up for review. Preserve the original sample positions. Test the first and last consonants, hand release, response and caption together at speed.
 
+### Direct one line in English and Hindi
+
+The pilot calls one command to three different people. In English it stays “Take it.” In Hindi the form shows the relationship. “पकड़” suits someone very close or a child, “पकड़ो” an equal and “पकड़िए” a stranger shown respect.
+
+1. **Choose the relationship.** Write the form of address for each pair in the character sheet before translating. Note what the pilot would use under pressure. If she changes it later, play the listener's reaction. Check verb endings against the gender of the speaker and the person addressed.
+2. **Find the weight.** Hindi usually places the verb last, so the decisive word can land later than in English. Mark the stressed word in each take. Let the gesture and the listener follow that take.
+3. **Watch the mouth.** “Take it” needs no lip closure. “पकड़ो” opens on one and ends rounded. “पकड़िए” ends spread. Look for closures on प, ब, भ and म. Follow the recording for फ, which may be a closure or an f, and for व, which may sound closer to v or w. Leave tongue positions hidden behind the teeth alone.
+4. **Check the text.** Compare the caption with the recording, including vowel signs, the dot in ड़ and joined letters. View it in the delivery font and player. Have a fluent listener judge each language without hearing the other.
+
+**Break and repair.** Put the English face animation under the Hindi take. Mark the missing opening closure and the wrong last vowel. Give the Hindi take its own face pass. Then confirm that the sling still leaves the hand at the same picture event. If a recognizer writes “पकड़” for “पकड़ो”, correct it. The error changes the relationship as well as the word.
+
 ## 2. Direct the body and face
 
 1. Model in metres. Match deck height to the pilot's actual reach. Mark the loaded foot, free foot, wrist, sling grip and gaze target. For motion capture, verify permission, source axes, rest pose, unit conversion, root path and sample rate. Retarget hips before extremities. Bake a copy for corrections.
 2. Block extremes with stepped keys. Shift weight over the support, rotate the pelvis, let the chest follow, then the shoulder, elbow and fingertips. Break simultaneous finger releases. The eyes catch the second sound while the shoulders still resist. At release match the sling's world transform and preserve its incoming velocity.
 3. In Blender parent a contact marker to the deck. Follow the heel and toe with separate markers. Pin only the part actually bearing weight. Animate the transition from heel to ball during push-off. View paths from above and from the side. A stiff knee suggests an unreachable target or wrong hip height. Fix reach before adding smoothing.
-4. Build a face test under broad neutral light, a grazing source and the intended light. Compare the neutral scan or approved design with a blink, jaw opening and cheek compression. Use asymmetric correctives on stretched eyelids, mouth corners, knuckles and knees. Fix scale, albedo, roughness and subsurface response before adding microdetail. Check peach fuzz, beard roots, wet eyes, tongue, gum line and fabric seams in moving close-up.
+4. Build a face test under broad neutral light, a grazing source and the intended light. Compare the neutral scan or approved design with a blink, jaw opening and cheek compression. Use asymmetric correctives on stretched eyelids, mouth corners, knuckles and knees. Fix scale, albedo, roughness and subsurface response before adding microdetail. Check pores and fine lines that stretch with the expression, peach fuzz, beard roots, wet eyes, tongue, gum line and fabric seams in moving close-up.
 5. Set line markers from the take. For a test phrase containing a visible lip closure, mark entry, sealed lips and release. Lead into the next vowel with cheeks and jaw. Check the result at speed with the other actor visible. If it feels mechanical, remove recurring beats, give a thought time to register and keep the listener alive.
 
 **Transfer.** Run down an incline, stop at the moving rail, catch a sleeve and kneel. Rebuild acceleration, foot flights, negative acceleration, support changes and fabric lag. Do a second take carrying weight. Compare paths and recovery time. A hand that opens while the load still hangs is a failed contact.
@@ -104,7 +115,7 @@ In the pilot's kitchen, stage a person returning with a wet coat, taking a cup f
 1. **Place the room.** Mark hinge axes, handles, countertop depth, tap reach, floor slope, furniture feet, outlet location and the line of sight to the window. Give the door clearance over the rug. With a wide lens, check the return walls and the room visible through the gap. Put heavy objects on supports and prove contact under a neutral lamp.
 2. **Work the entrance.** The thumb retracts the latch before the panel turns. The closer resists, a bag clears the edge, the seal compresses and the latch catches. A hanging coat loads the hook, swings, drips and settles. Trace each drop to the floor or mat. Keep the wet edge in the next view.
 3. **Use the kitchen.** Fingers pull a drawer along its runners. A loose spoon can shift when the drawer stops. A fitted divider stays attached. Transfer the cup from shelf to palm at the contact pose. Tip the jug, form the stream at the lip and raise the receiving level as the source empties. Keep liquid moving briefly after the cup stops. Check rim reflections, the last drop, the ring left on the counter and the same fill in the reverse.
-4. **Load soft surfaces.** Separate the frame, cushion, fabric and occupant. Let the cushion compress under the hips, a seam pull sideways and a loose cover recover after the person rises. Keep a crease under a book. A blanket pinned by a knee cannot slide out freely. Give a carpet pile a direction and keep the rug edge stable unless a foot catches it.
+4. **Load soft surfaces.** Separate the frame, cushion, fabric and occupant. Let the cushion compress under the hips, a seam pull sideways and a loose cover recover after the person rises. Keep a crease under a book. A blanket pinned by a knee cannot slide out freely. On a bed, sink the mattress under the hips first, then under the shoulders and head. Pull the sheet creases toward the load and let the hollow recover after the person rises. Give a carpet pile a direction and keep the rug edge stable unless a foot catches it.
 5. **Change the air and power.** Latch, sash travel and curtain clearance determine the opening. Match admitted wind, light and exterior noise. A motor coasts when switched off. Separate the switch click, relay, visible light change, reflected change and sound decay. A closed window can still transmit muffled traffic. Check every mirror for the correct room state and camera clearance.
 
 **Contact exercise.** Use the [marker test](#a-measurable-contact-test) during the planted interval only. Place the Deck reference on the flat top of a tray with local +Z pointing out of the surface. Place SoleContact on the actual bottom rim of a cup. Keep unit scale. After collecting the support-relative points, run these checks.
@@ -122,7 +133,7 @@ Translate and gently rotate the tray about its vertical axis. With the cup fixed
 
 Follow one purchase from the landing to the ferry. Give the seller, shopper, porter, bystander and animal separate destinations and reasons to wait. Keep one continuous reference take even if the cut uses inserts.
 
-- **Stock and payment.** Start with a counted display. The shopper tests one fruit, returns it to a different gap and chooses another. The scale pan sinks and settles under load. A bag opens, takes weight and pulls on the seller's fingers. The buyer closes a grip before the seller releases. Transfer the payment and change once. Carry the reduced stock, heavier bag and occupied hand through occlusion.
+- **Stock and payment.** Start with a counted display. The shopper tests one fruit, returns it to a different gap and chooses another. The scale pan sinks and settles under load. A bag opens, takes weight and pulls on the seller's fingers. A woven basket flexes at the rim and creaks as the fruit settles. The buyer closes a grip before the seller releases. Transfer the payment and change once. Carry the reduced stock, heavier bag and occupied hand through occlusion.
 - **Work in progress.** Let a vendor stir, stop to answer, put the utensil down and resume only when the hand is free. Keep the pot moving after the stir ends. Let steam rise, bend around the cover and disperse. Track the paper wrapping, damp thumb mark and used counter space. A fixed sign, tied corner and heavy crate should hold position under the same gust that lifts a loose edge.
 - **Shared space.** Give the porter a clear view of a crossing child. Unload the front wheel to mount a lip, let the load follow, then check the rear wheels. Vary yielding, sidesteps, glances and delays. Preserve a clear exit and accessibility route. Trace a distinctive shopper beyond both edges of an obstruction. A second angle must not clone them.
 - **Street response.** Follow awning tension through the tie and pole to runoff at the low corner. Let the puddle react to a boot, then a wheel. Stagger canopy flaps, hanging tags, trapped cloth and birds according to their actual exposure. Layer calls, footsteps and a rolling cart at their screen positions. Let a nearby conversation win the mix.
@@ -175,13 +186,35 @@ print("Peak contact offset in metres and frame", max(gap))
 
 **Limits.** This checks discrete samples and modelled radius. It cannot validate tyre deformation, motion between samples or perceived realism. For a turn, use the signed path integral along each wheel's own rolling direction and spin relative to its steering carrier. For suspension on uneven ground use contact geometry and the local surface normal. For intentional slip, compare with the approved reference and corresponding marks, sound and spray.
 
+### Fly a machine with weight
+
+A small aircraft circles the ferry while a search drone leaves the quay. Work out the motion before adding blur, spray or sound.
+
+1. **Aircraft.** In a steady level turn the tangent of the bank angle equals speed squared divided by gravity times radius. At 40 m/s and a 250 m radius the bank is about 33 degrees. Roll in as the path begins to curve and roll out as it straightens. On touchdown compress the landing gear and spin up the wheels.
+2. **Drone.** Bring the rotors up to speed before lift. Tilt the body into its acceleration and back to brake. At constant height and without drag, 3 m/s² needs about 17 degrees. A stabilised camera can stay level while the body tilts.
+3. **Helicopter.** Tilt the rotor disc and let the body follow. Flatten grass and drive ripples outward below it. Weaken both with height.
+4. **Cable car.** Keep the hanger close to vertical while the slope of the cable changes. Add swing at the start, at each tower and at the stop.
+
+**Check.** Read speed, radius and tilt from the animation at three frames and compare them with the calculation. The two formulas cover steady motion without wind. Use cleared reference footage for gusts and hard manoeuvres.
+
+### Stage a short fight
+
+Two deckhands struggle over the throttle while the ferry drifts. One wants to turn back and the other to hold course. Use simulation or a qualified stunt team.
+
+1. **Purpose.** Let the throttle show who is winning. Give each person a reason to stop.
+2. **Reach.** Place the feet, the rail and the distance first. Start each blow from the feet and hips. Hold the preparation long enough to read.
+3. **Contact.** Mark the contact frame. For a hit close the gap at that frame and start the recoil there or later. Motivate an earlier flinch by what the person sees. For a staged miss use the camera side that hides the gap and keep the timing true.
+4. **Recovery.** Let both bodies lose and regain balance. Carry breath, bruises, a torn seam and moved objects into the next shot.
+
+**Break and repair.** Start the head three frames before contact and play it at speed. Ask which moment feels false. Restore the order, then mute the impact and check that the hit still reads.
+
 ### Make weather travel through a set
 
 Run one moving shot from inside the terminal to the wet quay. Let a gust arrive as the van stops. Use the same world timing in every camera. Capture a neutral reference, a view without effects, the intended composite and a reverse with overlapping frames.
 
 - **Ground and buildings.** Survey steps, drains, thresholds, wall thickness, hand height and the waterline. Let puddles collect in depressions. Place stains beneath outlets and scuffs in actual foot traffic. Check one close seam under grazing light. Vary material roughness and edge wear by exposure. Hold texture scale through a camera move. Fix obvious repeat patterns before adding grain.
 - **Light and glass.** Keep the sun, sky and practical sources registered in world space. Trace one moving headlamp through its cast shadow, reflection on wet stone, visible source in the mirror and light on a face. A canopy blocks direct rain and changes the light. Check the dry strip underneath, splashback at the boundary and the sound under shelter.
-- **Wind, water and vegetation.** Place a flag, reeds and a loose sleeve at different distances along the gust. Let exposure, stiffness, shelter and inertia shape each response. Keep roots planted. Separate long swell, local chop, current, hull wake, foam and fine spray. Carry water down a wall to a drain and into the next cut. Test a lull without deleting accumulated wetness.
+- **Wind, water and vegetation.** Place a flag, reeds and a loose sleeve at different distances along the gust. Let exposure, stiffness, shelter and inertia shape each response. Keep roots planted. Separate long swell, local chop, current, hull wake, foam and fine spray. In a river run the current faster in mid-channel and along the outside of a bend, and slower at the banks. Let foam and leaves travel with it while the wave behind a stone stays in place. Carry water down a wall to a drain and into the next cut. Test a lull without deleting accumulated wetness.
 - **People and wildlife.** Give each traveller a destination, visible cue and reaction delay. Verify planted feet, carried weight, eye targets and reflections. Keep one person recognizable across a foreground wipe. A resting bird loads its feet before takeoff, gains lift and clears the roof. Check flock spacing and occlusion. Use animation or cleared reference for animal reactions.
 - **Machines and aftermath.** Trace the movement from control to joint, contact, deformation and rest. Check the collision proxy against the visible outline. Inspect shadows, reflections and debris after changing cameras. Preserve the previous cache until every affected shot, including later returns, has been checked.
 
@@ -215,6 +248,19 @@ Run one moving shot from inside the terminal to the wet quay. Let a gust arrive 
 | A crowd feels copied | Compare silhouettes and response times | Change initial activity, sightlines, gait phase, clothing and paths in the foreground |
 
 **Second effects exercise.** A storm tears a fictional sail away. Build the tension before the seam gives. Pin cloth at actual fittings, pre-roll under gravity, release the seam progressively, then let pressure fall. Use a simplified collision hull. Add fibre motion, rain shedding and the shadow sweep only after cloth timing works. Change wind direction and reproduce the test. Breaking the same edge at the same time regardless of load deserves investigation.
+
+### Build a fire that changes the room
+
+A rag beside the galley stove catches fire. Smoke gathers under the ceiling until the pilot opens the door. The reverse shows the passage outside. Keep the fire in simulation.
+
+1. **Cause and fuel.** Show the flame reach the rag. Spread the burning area along the fuel and let it shrink when the fuel is spent.
+2. **One room, one simulation.** Enclose the galley and the passage in one gas domain so both cameras share the smoke. Make the walls, ceiling and door collision objects. A cell is the longest side of the domain divided by Resolution Divisions, about 3 cm for 4 m and 128 divisions. Give each barrier at least two cells.
+3. **Prove the ceiling.** Bake a small test with the ceiling and one without it. In a small Blender 5.3.1 test a ceiling 0.6 cells thick was ignored without a warning and as much smoke rose above it as with no ceiling. Compare the smoke above the ceiling before raising the detail.
+4. **Settle the motion.** Approve it at the final Resolution Divisions because a change alters the movement. Add noise for fine detail afterwards. For a long bake use the Modular cache with Resumable. Bake All cannot be paused and resumed.
+5. **Light and air.** Drive the light on faces, walls and steam from the flame. Let dense smoke dim the ceiling lamp. When the door opens, move the hot layer out along the top and draw clearer air in below.
+6. **Aftermath.** Carry haze, soot, the burnt rag and the smell in the pilot's reaction into the reverse and into later returns. Match the crackle to the size of the flame.
+
+**Break and repair.** Clear the smoke at the cut and leave the firelight unchanged after the rag burns out. Ask a reviewer to find both faults without a hint. Restore the shared cache and link the light to the flame again. Check the reverse at speed.
 
 ### Resume after an interrupted render
 
@@ -319,10 +365,10 @@ ffprobe -v error -show_entries format=duration:stream=index,codec_type,codec_nam
 ffmpeg -nostdin -v error -xerror -i "$movie" -map 0:v:0 -map 0:a:0 -f null -
 ```
 
-Check each command's exit status. Inspect the JSON against the expected delivery record. The second command decodes the first video and first audio stream. It should fail on a missing required track. For a multilingual file repeat with each required audio index, such as `0:a:1` for the second audio stream. Inspect captions separately. These checks do not prove frame completeness, synchronization, intelligibility, rights or visual quality. Verify the frame manifest and screen the entire decoded film. Record the exact file digest and any defects. An upload needs its own authorization.
+Check each command's exit status. Inspect the JSON against the expected delivery record. Its width and height describe the file. Read the render settings or the source image sequence for the size that was rendered. The second command decodes the first video and first audio stream. It should fail on a missing required track. For a multilingual file repeat with each required audio index, such as `0:a:1` for the second audio stream. Inspect captions separately. These checks do not prove frame completeness, synchronization, intelligibility, rights or visual quality. Verify the frame manifest and screen the entire decoded film. Record the exact file digest and any defects. An upload needs its own authorization.
 
 ## References
 
-- [MPFB documentation](https://static.makehumancommunity.org/mpfb/), [Blender motion import](https://docs.blender.org/manual/en/latest/files/import_export/bvh.html) and [Blender render passes](https://docs.blender.org/manual/en/latest/render/layers/passes.html)
+- [MPFB documentation](https://static.makehumancommunity.org/mpfb/), [Blender motion import](https://docs.blender.org/manual/en/latest/files/import_export/bvh.html), [Blender render passes](https://docs.blender.org/manual/en/latest/render/layers/passes.html), [gas simulation settings](https://docs.blender.org/manual/en/latest/physics/fluid/type/domain/settings.html) and [simulation cache](https://docs.blender.org/manual/en/latest/physics/fluid/type/domain/cache.html)
 - [Kdenlive proxies](https://docs.kdenlive.org/en/project_and_asset_management/project_settings/proxy_settings.html), [subtitle editing](https://docs.kdenlive.org/en/effects_and_filters/subtitles.html) and [Ardour features](https://ardour.org/features.html)
 - [ffprobe](https://ffmpeg.org/ffprobe.html) and [FFmpeg stream selection](https://ffmpeg.org/ffmpeg.html)
