@@ -97,6 +97,64 @@ For the control, parent the marker to the moving deck and leave the local positi
 - For a road variation, keep one vehicle identity, wheelbase, tyre radius, colour, seating chart and damage map. For rolling without slip use wheel angle in radians = signed travel along that wheel's path divided by rolling radius. Test straight travel first, then inside and outside wheels on a turn. Add suspension compression, body roll and seat response. A window that disappears in the reverse angle needs a shared controller across both shots.
 - For a simulated conflict, sketch the rescue lane, opposing forces and bystanders before close coverage. Block intent, evasion, apparent contact, recoil, recovery and changed ability to move. Reuse one master timeline for background positions and accumulating damage. Keep hazardous action virtual or under qualified supervision.
 
+### Test a vehicle against the road
+
+Use a synthetic test at the ferry terminal. A loaded van turns off wet paving, stops beside a line of waiting people and opens its passenger door. Hold the same action in a continuous wide, a low wheel view and the passenger's reverse. Compare with cleared footage of a similar vehicle and surface. Mark any differences in speed, lens, load and weather.
+
+1. **Measure and block.** Mark the wheelbase, track, loaded rolling radius, axle centres, door swing and ground profile in actual units. Animate a slow turn with separate steering pivots. Trace each tyre along its own path. The inside and outside wheels travel different distances. Keep wheel spin separate from steering and body roll. Check clearance under the sill and at the kerb.
+2. **Load the vehicle.** Set ride height from the load. On braking, let the front compress and the rear unload before settling. Match the driver's gaze, steering hand, shifted weight, passenger restraint and delayed cargo motion. A sliding crate stops against a real restraint. Show the brake lights and their wet reflections from the same controller.
+3. **Operate the cabin.** Release the latch before hinge travel. Give the passenger space to unweight the cushion, plant a foot and move clear of the door. Check hands, seals, glass thickness, mirrors and the view through the open gap. Carry the same wipe arc, drops, headrest occlusion and window height into the reverse. Change the sound perspective with the opening.
+4. **Finish in motion.** Check unblurred tyre contact, then restore the intended shutter. Follow a chipped rim, a tread mark, a road seam and a reflected lamp across the cut. If the tyre holds its mark but the reflection swims, repair the surface mapping or compositing track. Validate the result at speed and at delivery resolution.
+
+### Measure rolling error
+
+Isolate one rigid wheel rolling straight along world +X on a flat static surface at Z = 0. Use metres, unit scale, an unparented hub named `TestWheel` with unapplied spin stored as continuous XYZ Euler Y angles, no constraints, tilt, slip or steering. Positive Y rotation rolls toward +X. Adjust the radius and inclusive sample frames to the test. Run this read-only measurement in a disposable Blender scene without frame-change side effects.
+
+```python
+import bpy
+
+scene = bpy.context.scene
+wheel = bpy.data.objects["TestWheel"]
+radius = 0.32
+original = scene.frame_current, scene.frame_subframe
+previous = None
+slip, gap = [], []
+try:
+    for frame in range(1, 26):
+        scene.frame_set(frame)
+        graph = bpy.context.evaluated_depsgraph_get()
+        hub = wheel.evaluated_get(graph)
+        x, _, z = hub.matrix_world.translation
+        angle = hub.rotation_euler.y
+        gap.append((abs(z - radius), frame))
+        if previous is not None:
+            dx = x - previous[0]
+            roll = radius * (angle - previous[1])
+            slip.append((abs(dx - roll), frame))
+        previous = x, angle
+finally:
+    scene.frame_set(original[0], subframe=original[1])
+
+print("Peak rolling residual in metres and ending frame", max(slip))
+print("Peak contact offset in metres and frame", max(gap))
+```
+
+**Control.** At each integer sample set X to `0.04 * (frame - 1)` metres, Y rotation to `X / radius` radians and Z to the radius. Expect near-zero residuals. Advance only the rotation at frame 13 by 0.25 radians. Expect a 0.08 m rolling error on both adjoining steps despite the correct end pose. Restore rotation, then lift the hub by 0.02 m at frame 19. Only the contact check should respond. Compare magnitudes with numerical tolerance. A tied maximum may report either step.
+
+**Limits.** This checks discrete samples and modelled radius. It cannot validate tyre deformation, motion between samples or perceived realism. For a turn, use the signed path integral along each wheel's own rolling direction and spin relative to its steering carrier. For suspension on uneven ground use contact geometry and the local surface normal. For intentional slip, compare with the approved reference and corresponding marks, sound and spray.
+
+### Make weather travel through a set
+
+Run one moving shot from inside the terminal to the wet quay. Let a gust arrive as the van stops. Use the same world timing in every camera. Capture a neutral reference, a view without effects, the intended composite and a reverse with overlapping frames.
+
+- **Ground and buildings.** Survey steps, drains, thresholds, wall thickness, hand height and the waterline. Let puddles collect in depressions. Place stains beneath outlets and scuffs in actual foot traffic. Check one close seam under grazing light. Vary material roughness and edge wear by exposure. Hold texture scale through a camera move. Fix obvious repeat patterns before adding grain.
+- **Light and glass.** Keep the sun, sky and practical sources registered in world space. Trace one moving headlamp through its cast shadow, reflection on wet stone, visible source in the mirror and light on a face. A canopy blocks direct rain and changes the light. Check the dry strip underneath, splashback at the boundary and the sound under shelter.
+- **Wind, water and vegetation.** Place a flag, reeds and a loose sleeve at different distances along the gust. Let exposure, stiffness, shelter and inertia shape each response. Keep roots planted. Separate long swell, local chop, current, hull wake, foam and fine spray. Carry water down a wall to a drain and into the next cut. Test a lull without deleting accumulated wetness.
+- **People and wildlife.** Give each traveller a destination, visible cue and reaction delay. Verify planted feet, carried weight, eye targets and reflections. Keep one person recognizable across a foreground wipe. A resting bird loads its feet before takeoff, gains lift and clears the roof. Check flock spacing and occlusion. Use animation or cleared reference for animal reactions.
+- **Machines and aftermath.** Trace the movement from control to joint, contact, deformation and rest. Check the collision proxy against the visible outline. Inspect shadows, reflections and debris after changing cameras. Preserve the previous cache until every affected shot, including later returns, has been checked.
+
+**Repair exercise.** Reverse the wind in world space for one camera only, reset the window and repeat a pedestrian. Ask the reviewer to locate each break without a hint. Restore the shared simulation, rig and background tracks. Compare the repaired frames, their neighbors and the complete cut with sound. When thinning distant geometry for speed, compare silhouettes, shadows, reflections and frame-to-frame stability against the full-detail test. Hold final approval if the discrepancy survives playback.
+
 ## 4. Shoot and integrate the water
 
 **A. Camera and plate.** Start with a static proxy camera, then add a short motivated move. For authorized photographed footage, record sensor, focal length, shutter, focus, distortion reference, grey and chrome references, empty plate and scale measurements. Track fixed features at near and far depths. Exclude the moving sea. Undistort with overscan, solve, set floor and scale, project a test grid and compare corners and horizon over time. If features slide together, revisit camera motion. If only the edges swim, revisit distortion. Pure rotation gives weak depth information. Use surveyed geometry or a more suitable shot.

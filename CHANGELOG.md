@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Extend photographic review to vehicles, working sets, weather, water, wildlife and crowds. Add a Blender exercise for wheel travel and road contact.
 - Add film-production with a production prompt, character and story exercises, practical filmmaking and VFX lessons, tool selection, mandatory rights review and local delivery checks.
 - Teach selective render recovery with a read-only Python example for checking frame records and planning missing ranges.
 

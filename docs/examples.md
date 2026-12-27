@@ -26,6 +26,12 @@ Expect a specific learned habit, competing duties, an action with a cost and a c
 
 Expect seven reusable frames, five pending and zero launches. Once safe, the inclusive ranges are 41–42 and 47–49, once across both dubs. Recheck dependencies and worker ownership. If a visible face pass changes, separate the affected pictures. Try the [restart exercise](film-production-tools.md#resume-after-an-interrupted-render).
 
+### Photographic realism exercise
+
+> A van stops on a rainy quay. Its wheels land at the right angle but slide midway. A passenger opens the door. The reverse shows a dry seat, a closed window, water under a canopy and a second copy of the same traveller. Give a diagnostic plan before requesting new renders.
+
+Expect a per-step wheel test, ground clearance check, timing of window and door controls, shelter and splash analysis, and a trace of the traveller through the cut. A dry seat or a puddle may be correct. Check exposure history before requesting a repair. Compare a controlled variation and retest the moving reverse. See the [vehicle test](film-production-tools.md#test-a-vehicle-against-the-road) and [weather exercise](film-production-tools.md#make-weather-travel-through-a-set).
+
 ### General smoke test
 
 For a read-only smoke test, ask the client to invoke evidence-review and review a small sample diff without running commands or editing files. Check the client actually loaded the skill. Then confirm it reports missing evidence instead of fabricating tests. These are evaluation scenarios, not recorded test results.
