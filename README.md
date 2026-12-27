@@ -8,7 +8,7 @@ Early-stage release candidate. No production integration, adoption or runtime cl
 | --- | --- |
 | regression-testing | Verify bug fixes and contract preservation |
 | evidence-review | Review changes and actual verification evidence |
-| [film-production](skills/film-production/SKILL.md) | Learn, produce and review original films. See the [practical VFX lessons and tool guide](docs/film-production-tools.md). |
+| [film-production](skills/film-production/SKILL.md) | Learn, produce and review original films. See the [animatic correction instructions](agent.md) and [practical VFX lessons](docs/film-production-tools.md). |
 | safe-release | Prepare releases with explicit authorization and safeguards |
 | failure-state-audit | Distinguish empty data from request failures |
 

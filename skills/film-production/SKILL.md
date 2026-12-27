@@ -1,6 +1,6 @@
 ---
 name: film-production
-description: Teach, plan, make or review an original narrative film from screenplay through delivery. Use for screenwriting, character arcs, film bibles, cinematic 3D or live action, multilingual performance, physically grounded motion, photoreal vehicles and environments, VFX, render optimization and recovery after interruptions, score, editorial continuity, clearances and YouTube release. Adapt to the authorized stage.
+description: Teach, plan, make or review an original narrative film from screenplay through delivery. Use for animatic corrections, unclear openings, overlapping hands and props, missing background sound, title reveals, screenwriting, character arcs, film bibles, cinematic 3D or live action, multilingual performance, physically grounded motion, photoreal vehicles and environments, VFX, render optimization and recovery after interruptions, score, editorial continuity, clearances and YouTube release. Adapt to the authorized stage.
 license: MIT
 ---
 
@@ -141,6 +141,17 @@ Run the cut once without score. Mark the exact frame a character learns somethin
 - Route dialogue, breaths, Foley, backgrounds, hard effects, designed effects, source music, underscore and vocals separately where practical. Print aligned stems with documented shared effects and bus processing. Check the reconstructed mix, a dialogue-free international mix, mono, small speakers, captions, tails and the final compressed playback. Do not force every sound into every shot.
 
 ## 5. Produce under real limits
+
+### Correct an existing animatic
+
+For a correction request, repair the authorized preview in a new private revision. Keep the original and any approved prototype intact. Work locally. Leave final rendering and release locked until separately authorized. The repository's optional `agent.md` expands this procedure. These steps also work with this file alone.
+
+1. Match the viewer's cut to the checkpoint, approved story, shot list, language ledgers and sound map. Reconcile actual shot IDs, held drawings, delivery frames, credits and timecode. Keep unresolved alternatives separate. Log each complaint and check the entire cut for repeats.
+2. Test the opening without a synopsis. Show the relationship through action, then the interruption, choice, visible consequence and response. Establish a working object before it fails. Carry a recognizable detail through any time jump. Ask a fresh viewer what changed and who is at risk. Preserve the intended mystery.
+3. Distinguish an in-world sign from the release title. Establish the sign earlier. If light or perspective transforms it, show the contributing surfaces, motivate their alignment and hold the finished title legibly. Verify each language at viewing size.
+4. Step through every contact from approach to release, including intervening poses and adjacent cuts. Use a second angle to distinguish occlusion from penetration. Repair scale, pose, grip, support, cloth, prop ownership or constraint timing at source. Measure both drift and separation. Recheck loaded motion, shadows and silhouettes at speed. Retest detailed rigs separately.
+5. Map ambient beds, Foley, dialogue, effects, music and intentional quiet per interval. Solo backgrounds under speech and between lines. Trace missing sound through routing and each decoded export. Restore perspective and transitions. Leave unscored passages unscored. Check protected silence sample by sample on every channel of the master and aligned decodes, including a listening check on both sides.
+6. Rebuild affected dependencies under the project guards. Check every cue, translated glyph, caption, face and essential action. Screen each revised language continuously with sound, muted and audio only. Save before and after clips, exact ranges, measured results, actual viewing and listening coverage, fluent review status and rollback location. Leave unobserved checks pending. A still sequence or passing encode cannot close a motion, sound or comprehension issue.
 
 ### Resume a render
 

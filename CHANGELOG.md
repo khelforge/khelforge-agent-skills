@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add animatic correction instructions for opening clarity, physical contact, sound continuity, intentional silence, titles and multilingual playback. Include a read-only PCM silence exercise.
 - Require finals at the approved rendered pixel size and owner approval for enlarged frames. Add exercises for smoke and fire, aircraft and drones, a short fight, and one line in English and Hindi. Name pores, beds, baskets and rivers in the existing checks.
 - Trace household interactions and market transactions across cameras, including contact, ownership and objects at rest.
 - Extend photographic review to vehicles, working sets, weather, water, wildlife and crowds. Add a Blender exercise for wheel travel and road contact.

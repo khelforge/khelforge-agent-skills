@@ -14,7 +14,7 @@ Download or clone this repository into a separate directory. In your target proj
 
 Codex and Antigravity may share the same project directory. Install only once there. Claude Code uses a separate directory. Prefer project-local installation to avoid affecting unrelated projects.
 
-For film-production, the installed file includes a complete short exercise and tool map. To teach the extended workshop, also provide the [tool guide](film-production-tools.md) from the same revision as a separate reference. Keep the production master, media and rights records in your private workspace.
+For film-production, the installed file includes the animatic correction procedure, a short exercise and a tool map. For a detailed correction pass, explicitly give the assistant [agent.md](../agent.md) from the same revision as a reference. Copying only the skill directory leaves this optional file in the repository. Keep any existing project instructions intact. For the extended workshop, provide the [tool guide](film-production-tools.md). Keep the production master, media and rights records in your private workspace.
 
 ## Discovery and smoke test
 

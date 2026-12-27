@@ -44,6 +44,12 @@ Track ownership, stock, occupied hands and the hidden exchange. Test vertical cl
 
 Expect the enlarged frames to be recorded as 2560 by 1440 renders and held until the owner approves them. Find that the ceiling is thinner than one cell and test it before adding detail. Correct the caption, question the form of address and check it with a fluent listener. See the [fire exercise](film-production-tools.md#build-a-fire-that-changes-the-room) and the [language exercise](film-production-tools.md#direct-one-line-in-english-and-hindi).
 
+### Animatic correction exercise
+
+> In a ferry workshop, a mechanic grabs a wrench as the lights go out. The viewer cannot tell what stopped. In the reverse, the glove appears to pass through the handle. A compressor disappears under dialogue in one dub. The final title briefly looks like a misspelling of the sign over the door. The encode passed. Review the cut before final rendering.
+
+Use the [correction instructions](../agent.md). Look for a running machine before the outage and its visible effect afterward. Check the grip from another angle before changing the pose. Compare both background stems with their mixes and the intended power loss. Check the sign and title against the approved artwork before changing letters. Keep the preview open for review if the motion or sound was unavailable. Run the [background gap exercise](film-production-tools.md#find-a-missing-background-under-speech) to test the difference between a quiet stem and a quiet mix.
+
 ### General smoke test
 
 For a read-only smoke test, ask the client to invoke evidence-review and review a small sample diff without running commands or editing files. Check the client actually loaded the skill. Then confirm it reports missing evidence instead of fabricating tests. These are evaluation scenarios, not recorded test results.

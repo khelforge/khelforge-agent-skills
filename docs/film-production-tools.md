@@ -342,6 +342,64 @@ Start by spotting the cut without score. Create markers for each change of viewp
 3. In Ardour group voices, breaths, Foley, backgrounds, effects, source music, score and vocals. Test the score at equal perceived level against the dry cut. Check small speakers, mono, full-range playback, both languages and a music-and-effects export. Make the visible contact the sync reference. Carry reverb across natural cuts but stop all sends and tails for absolute silence.
 4. For a quiet beat, solo the return tracks and listen before and after the boundary. At 24 fps and 48 kHz each frame spans 2,000 sample frames. Check a lossless print at sample precision and the decoded web copy by ear. Record codec padding or leakage separately. Confirm captions carry important offscreen signals without spoiling a reveal.
 
+### Find a missing background under speech
+
+Take a scene with a continuous atmosphere and a line across a cut. In a disposable version, mute half a second of only the background under the line. Export the aligned background stem and the mix. Run these read-only checks from their directory.
+
+```sh
+ffmpeg -nostdin -hide_banner -v info -i ./background.wav -map 0:a:0 -af "silencedetect=noise=-60dB:d=0.25:mono=1" -f null -
+ffmpeg -nostdin -hide_banner -v info -i ./mix.wav -map 0:a:0 -af "silencedetect=noise=-60dB:d=0.25:mono=1" -f null -
+```
+
+Check exit codes before reading the channel reports. The example settings flag intervals of at least a quarter second below the selected threshold per channel. Set the threshold using known good room tone and the duration using the shortest gap of concern. Keep both settings in the report. Align the reported times to the cut using the stem start offset.
+
+Expect a gap on the muted stem, while the voice may keep the mix above the threshold. Compare each candidate with the approved sound map and listen on both sides. A quiet perspective change can be correct. Missing ambience covered by hum can escape detection. If the stem is intact but the mix loses the room, compare the background bus before and after ducking, then inspect export routing. Fix the source, repeat both passes and listen to the actual delivery file.
+
+### Check a protected interval for digital silence
+
+Use this read-only exercise only where the sound map calls for exact zero. Start with a lossless signed integer PCM WAV at its original precision. Sample frame zero must correspond to picture frame zero. For exports, first verify track selection, time origin, codec delay, trim and duration. Avoid gain changes, downmixing, dithering or reducing precision. Check floating-point decodes directly in a sample editor that preserves their values.
+
+The function expects an exact frame rate, a zero-based start and an exclusive end. It rejects fractional sample boundaries so the production's rounding policy can be resolved explicitly. It raises on unsupported input or missing samples. A result of `None` means all channels are zero inside this interval. Otherwise it returns the first nonzero sample frame and channel, both zero-based.
+
+```python
+import wave
+from fractions import Fraction
+
+
+def first_leak(path, start, stop, fps):
+    if not all(type(n) is int for n in (start, stop)) or not 0 <= start < stop:
+        raise ValueError("Expected a nonempty frame range")
+    if not isinstance(fps, (int, Fraction)) or isinstance(fps, bool) or fps <= 0:
+        raise ValueError("Use a positive integer or Fraction for fps")
+    with wave.open(str(path), "rb") as track:
+        width = track.getsampwidth()
+        channels = track.getnchannels()
+        rate = track.getframerate()
+        if track.getcomptype() != "NONE" or width not in (2, 3, 4) or rate <= 0:
+            raise ValueError("Expected 16, 24 or 32 bit integer PCM")
+        step = Fraction(rate, 1) / fps
+        first, end = start * step, stop * step
+        if first.denominator != 1 or end.denominator != 1:
+            raise ValueError("Resolve fractional sample boundaries first")
+        if end > track.getnframes():
+            raise ValueError("Interval exceeds the available audio")
+        position, limit = int(first), int(end)
+        track.setpos(position)
+        frame_bytes = width * channels
+        while position < limit:
+            count = min(8192, limit - position)
+            block = track.readframes(count)
+            if len(block) != count * frame_bytes:
+                raise ValueError("Truncated PCM data")
+            if block.count(0) != len(block):
+                offset = next(i for i, value in enumerate(block) if value)
+                return position + offset // frame_bytes, (offset // width) % channels
+            position += count
+        return None
+```
+
+Try `first_leak("test.wav", 24, 48, 24)` on a synthetic three-second stereo fixture at 48 kHz. Keep sample frames 48000 through 95999 zero and put a click at 96000. Expect `None`. Add one nonzero sample at 95999 on the right channel. Expect `(95999, 1)`. Repeat on the actual master and each correctly aligned language export using their own approved intervals. Listen across both edges. This check cannot detect missing atmosphere in scenes with dialogue. For those scenes, solo the background and compare against the [correction instructions](../agent.md).
+
 ## 7. Clear the exact use
 
 Make a private record for each asset or text revision. Example fields to copy into a private ledger follow.
