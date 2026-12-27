@@ -97,6 +97,38 @@ For the control, parent the marker to the moving deck and leave the local positi
 - For a road variation, keep one vehicle identity, wheelbase, tyre radius, colour, seating chart and damage map. For rolling without slip use wheel angle in radians = signed travel along that wheel's path divided by rolling radius. Test straight travel first, then inside and outside wheels on a turn. Add suspension compression, body roll and seat response. A window that disappears in the reverse angle needs a shared controller across both shots.
 - For a simulated conflict, sketch the rescue lane, opposing forces and bystanders before close coverage. Block intent, evasion, apparent contact, recoil, recovery and changed ability to move. Reuse one master timeline for background positions and accumulating damage. Keep hazardous action virtual or under qualified supervision.
 
+### Direct every object in a room
+
+In the pilot's kitchen, stage a person returning with a wet coat, taking a cup from a cupboard, pouring water and leaving the cup near a window. Carry the action into a reverse and a later return. Use a private inventory of everything visible, audible or reflected. Include the items that stay still.
+
+1. **Place the room.** Mark hinge axes, handles, countertop depth, tap reach, floor slope, furniture feet, outlet location and the line of sight to the window. Give the door clearance over the rug. With a wide lens, check the return walls and the room visible through the gap. Put heavy objects on supports and prove contact under a neutral lamp.
+2. **Work the entrance.** The thumb retracts the latch before the panel turns. The closer resists, a bag clears the edge, the seal compresses and the latch catches. A hanging coat loads the hook, swings, drips and settles. Trace each drop to the floor or mat. Keep the wet edge in the next view.
+3. **Use the kitchen.** Fingers pull a drawer along its runners. A loose spoon can shift when the drawer stops. A fitted divider stays attached. Transfer the cup from shelf to palm at the contact pose. Tip the jug, form the stream at the lip and raise the receiving level as the source empties. Keep liquid moving briefly after the cup stops. Check rim reflections, the last drop, the ring left on the counter and the same fill in the reverse.
+4. **Load soft surfaces.** Separate the frame, cushion, fabric and occupant. Let the cushion compress under the hips, a seam pull sideways and a loose cover recover after the person rises. Keep a crease under a book. A blanket pinned by a knee cannot slide out freely. Give a carpet pile a direction and keep the rug edge stable unless a foot catches it.
+5. **Change the air and power.** Latch, sash travel and curtain clearance determine the opening. Match admitted wind, light and exterior noise. A motor coasts when switched off. Separate the switch click, relay, visible light change, reflected change and sound decay. A closed window can still transmit muffled traffic. Check every mirror for the correct room state and camera clearance.
+
+**Contact exercise.** Use the [marker test](#a-measurable-contact-test) during the planted interval only. Place the Deck reference on the flat top of a tray with local +Z pointing out of the surface. Place SoleContact on the actual bottom rim of a cup. Keep unit scale. After collecting the support-relative points, run these checks.
+
+```python
+origin = points[0]
+drift = max((p.xy - origin.xy).length for p in points)
+print("Horizontal drift in metres", drift)
+print("Signed contact height range in metres", min(p.z for p in points), max(p.z for p in points))
+```
+
+Translate and gently rotate the tray about its vertical axis. With the cup fixed on the surface expect near-zero values. Raise it 0.01 m locally throughout the interval. Drift should still be near zero while both height limits read +0.01 m. Negative height indicates penetration. Repeat around the base to catch tilt. During handoff compare poses and velocities immediately before and after changing support. A deliberate slide must have a force, friction and a stopping point.
+
+### Choreograph a working market
+
+Follow one purchase from the landing to the ferry. Give the seller, shopper, porter, bystander and animal separate destinations and reasons to wait. Keep one continuous reference take even if the cut uses inserts.
+
+- **Stock and payment.** Start with a counted display. The shopper tests one fruit, returns it to a different gap and chooses another. The scale pan sinks and settles under load. A bag opens, takes weight and pulls on the seller's fingers. The buyer closes a grip before the seller releases. Transfer the payment and change once. Carry the reduced stock, heavier bag and occupied hand through occlusion.
+- **Work in progress.** Let a vendor stir, stop to answer, put the utensil down and resume only when the hand is free. Keep the pot moving after the stir ends. Let steam rise, bend around the cover and disperse. Track the paper wrapping, damp thumb mark and used counter space. A fixed sign, tied corner and heavy crate should hold position under the same gust that lifts a loose edge.
+- **Shared space.** Give the porter a clear view of a crossing child. Unload the front wheel to mount a lip, let the load follow, then check the rear wheels. Vary yielding, sidesteps, glances and delays. Preserve a clear exit and accessibility route. Trace a distinctive shopper beyond both edges of an obstruction. A second angle must not clone them.
+- **Street response.** Follow awning tension through the tie and pole to runoff at the low corner. Let the puddle react to a boot, then a wheel. Stagger canopy flaps, hanging tags, trapped cloth and birds according to their actual exposure. Layer calls, footsteps and a rolling cart at their screen positions. Let a nearby conversation win the mix.
+
+**Break and repair.** Hide the transfer behind a passerby. Deliberately reset the bag to empty in the reverse, repeat the payment and let a stall leg slide. Trace the last shared frame of hands, stock, contact and shadows. Restore the same prop state and timing across both cameras. Screen the wide muted, then the cut with sound. Ask who has the bag, what changed on the counter and why the crowd made space.
+
 ### Test a vehicle against the road
 
 Use a synthetic test at the ferry terminal. A loaded van turns off wet paving, stops beside a line of waiting people and opens its passenger door. Hold the same action in a continuous wide, a low wheel view and the passenger's reverse. Compare with cleared footage of a similar vehicle and surface. Mark any differences in speed, lens, load and weather.

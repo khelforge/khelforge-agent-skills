@@ -32,6 +32,12 @@ Expect seven reusable frames, five pending and zero launches. Once safe, the inc
 
 Expect a per-step wheel test, ground clearance check, timing of window and door controls, shelter and splash analysis, and a trace of the traveller through the cut. A dry seat or a puddle may be correct. Check exposure history before requesting a repair. Compare a controlled variation and retest the moving reverse. See the [vehicle test](film-production-tools.md#test-a-vehicle-against-the-road) and [weather exercise](film-production-tools.md#make-weather-travel-through-a-set).
 
+### Everyday motion exercise
+
+> A shopper carries a purchase home. The bag disappears behind a cart. In the reverse, both people hold the money. A cup rides a moving tray with zero drift but a visible gap. A hanging towel rocks while the door and window stay closed. Review the motion before rerendering.
+
+Track ownership, stock, occupied hands and the hidden exchange. Test vertical clearance separately from drift. Check for a fan or earlier disturbance before changing the towel. Preserve unaffected objects and list the cuts that need a second look. Try the [room exercise](film-production-tools.md#direct-every-object-in-a-room) and [market exercise](film-production-tools.md#choreograph-a-working-market).
+
 ### General smoke test
 
 For a read-only smoke test, ask the client to invoke evidence-review and review a small sample diff without running commands or editing files. Check the client actually loaded the skill. Then confirm it reports missing evidence instead of fabricating tests. These are evaluation scenarios, not recorded test results.
