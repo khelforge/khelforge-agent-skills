@@ -16,6 +16,8 @@ Codex and Antigravity may share the same project directory. Install only once th
 
 For film-production, the installed file includes the animatic correction procedure, a short exercise and a tool map. For a detailed correction pass, explicitly give the assistant [agent.md](../agent.md) from the same revision as a reference. Copying only the skill directory leaves this optional file in the repository. Keep any existing project instructions intact. For the extended workshop, provide the [tool guide](film-production-tools.md). Keep the production master, media and rights records in your private workspace.
 
+For a full film review, keep the entire reviewed checkout available beside the installed instructions. Compare the checkout and installed SKILL.md byte for byte. Tell the assistant the checkout path for the current session. Review [production review](production-review.md) before using the optional [plan checker](../scripts/check_production_plan.py). A project with just the installed Markdown can use the manual procedure. Never copy private production records into the reusable checkout.
+
 ### Optional workshops
 
 Keep a separate reviewed checkout of this repository for the [model](modeling.md), [character](characters.md), [environment](worlds.md), [animation](animation.md) and [audio](sound-review.md) exercises. The [selector builder](../scripts/build_selector.py) runs in a fresh Blender session. The [audio checker](../scripts/check_sound.py) uses standard Python and a private map outside the checkout. Neither tool runs during installation. The Blender exercises are separate from Python CI.

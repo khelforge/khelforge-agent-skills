@@ -30,6 +30,22 @@ For new geometry, missing rigs, location matching and lighting, use the [asset t
 
 Record each complaint against the affected ranges and search the rest of the film for the same fault. Review each language at normal speed with its actual sound and captions. Use muted and audio-only passes to isolate causes. If playback or the source is unavailable, keep that review open and continue the checks that are possible.
 
+## Decide what an observation proves
+
+For every issue keep the original evidence, the earliest cause, all downstream uses, one controlled comparison and the result after repair. A preview may establish staging while surface detail, acting or the final mix remains open.
+
+| Observation | False conclusion to avoid | Required follow through |
+| --- | --- | --- |
+| The plan contains equal total frames | The cut matches | Check the first differing boundary, adjacent cuts and the credit tail. Compare against a real edit export. |
+| Both languages have the same line count | Voices are complete | Check speakers, words, pauses, take IDs, measured sample ranges, listening, lip sync and caption timing independently. |
+| Hand control follows the prop | The fingers make contact | Measure the evaluated palm and fingertips against moving geometry. Check the free hand, wrist, opposite side and camera silhouette throughout loading and release. |
+| The same actor appears after a time jump | The transition reads | Compare age-specific scale at a fixed landmark, the inherited gesture, clothing wear, prop repair and the change in room sound. Test comprehension without the time card, then restore and check both cards. |
+| A moving object pauses during a light failure | The outage is legible | Track the powered parts, moving masses, reflections and unpowered sounds separately. Show a physical reason for a sudden stop. |
+| Audio meters move | Every background is present | Compare isolated stems, pre-mix routing and decoded tracks through speech, pauses, edits and language switches. |
+| An export check passes | A person watched the movie | Record who watched or listened, the ranges and versions covered and the review still needed. |
+
+Use the [production review](docs/production-review.md) when the two books, ledger and actual edit disagree. Keep the real edit and proposed variants separate. Never revise an approved story, invent a take or silently remove an unresolved interval to obtain a pass.
+
 ## Direct the correction pass
 
 Start with the earliest moment where the viewer loses the thread. A confusing reaction may originate in a missing look two shots earlier. A floating tool may come from a bad attachment in a previous shot. Trace the cause before changing a later symptom.

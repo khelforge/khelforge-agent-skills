@@ -24,6 +24,7 @@ For film review, the [four-shot exercise](docs/film-production-tools.md#direct-a
 
 | Workshop | Practical outcome |
 | --- | --- |
+| [Production review](docs/production-review.md) | Reconcile shot timing, split edits, credits and bilingual take records with the [plan checker](scripts/check_production_plan.py) |
 | [Asset tools](docs/asset-tools.md) | Test UniRig, MapAnything, Hunyuan3D and Poly Haven on suitable shots and [check finished exports](scripts/check_export.py) |
 | [Model building](docs/modeling.md) | Scale, topology, UVs, materials and an editable [Blender selector](scripts/build_selector.py) |
 | [Characters](docs/characters.md) | Face and body rigs, hands, eyes, skin, hair, garments and worn devices |

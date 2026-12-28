@@ -8,10 +8,45 @@ license: MIT
 
 Make the audience understand a decision before spending a frame on its consequences. Work from the supplied private film master. This workflow is reusable. Keep all scripts, likenesses, footage, takes, workstation details and rights evidence inside the authorized private project.
 
-## Production prompt
+## Start with the current assignment
+
+Identify the authorized result first. A request to continue inherits the last confirmed scope. Work through independent tasks when one source is missing. Never infer final rendering, a new service, spending, uploading or release from approval of a draft. Keep the production private.
+
+| Request | First action | Deliver within scope |
+| --- | --- | --- |
+| Explain or teach | Locate the exact decision or fault | A clear explanation or bounded exercise. No production changes. |
+| Write or develop | Identify the accepted premise and unresolved choices | A complete requested draft, with proposed changes labeled |
+| Audit a cut | Match the correct version and language to the complaint | Evidence by range, smallest source repair and what remains unreviewed |
+| Correct an animatic | Preserve the cut and reproduce one fault in motion | Repair every affected occurrence, rebuild affected previews and compare both sides of each change |
+| Resume production | Check current jobs, ownership, resource guards and dependency revisions | Verified reusable work, outstanding ranges and only the authorized new output |
+| Deliver or publish | Verify the approved revision, rights, destinations and separate permissions | The exact authorized package or release record |
+
+### Resume without losing decisions
+
+1. Read the private project instructions, checkpoint, open issues, current master and approval record before making changes. Resolve paths relative to the project. Review existing jobs and local edits before starting a second worker. Treat a log, file name or recent timestamp as a lead. Verify the actual version.
+2. Separate approved intent, proposed direction, observed edit and rendered result. Preserve the owner's decisions when an alternate book changes a line, shot or story fact. Ask only about unresolved choices that change the work. Continue unaffected repairs.
+3. Reconcile coverage before a rebuild. Use delivery frames with exclusive ends. Compare camera, motion and sound ranges for every shot, account for credit cards, and map real edit units back to the plan. Distinguish one split shot from two story beats. Keep unmapped intervals open. Never invent a split to reconcile totals.
+4. Match every language by cue ID, speaker, ordered words and pauses. Keep text, take, sample timing, performance, lip sync, caption and listening approval separate. Preserve missing fields as unknown. Never backfill recorded timings from estimated reading speed.
+5. When the private workstation is offline, work from authorized copies only. Review the available documents or existing material, identify the unavailable layers and keep a precise restart record. Never replace a missing cut with a newly staged example and describe it as repaired.
+
+### Use the matching workshop
+
+The installed instructions work alone. With a reviewed repository checkout, read `agent.md` for existing cuts and `docs/production-review.md` for the input formats. Keep all helper paths relative to that checkout and all film inputs outside it. Verify that both copies of this file match. Never run scripts merely because the skill was loaded.
+
+| Need | Reference and optional local check |
+| --- | --- |
+| Plans, performance and edit mapping | `scripts/check_production_plan.py` with the approved timing, two books and token ledger. Use an edit list only when independently obtained. Missing timing stays visible. |
+| Ages and identities | `docs/cast-continuity.md`, `docs/characters.md` and `scripts/check_cast.py` with a separate observed inventory |
+| Models, sets and light | `docs/modeling.md`, `docs/worlds.md`, `docs/selector-lighting.md` and `docs/asset-tools.md` |
+| Body motion, camera and contact | `docs/animation.md`, `docs/film-production-tools.md` and `scripts/blender_contact.py` |
+| Audio and decoded versions | `docs/sound-review.md`, `scripts/check_sound.py` and `scripts/check_export.py` |
+
+Read the relevant helper and check its input requirements before use. If an input uses another format, retain its precision and check it directly. Never reshape approved content just to pass a helper. Keep outputs and local paths private.
+
+### Production prompt
 
 ```text
-Use film-production as my director and production supervisor. Read the authorized film master, latest cut, change notes and project instructions. Preserve accepted story beats, performances and work in progress. Determine the authorized stage and produce its actual deliverables. Name each tool you will use, what it receives, what it produces and how you will verify the result. Build a continuous film with credible human behavior, distinct voices and original sound. Track every scene, spoken word, transition, shot, sound, asset and clearance. Spot background music, small physical sounds and intentional silence for every interval. Require evidence for the exact use of every script revision, line, translation, performance and asset. Hold affected work when evidence is missing. Build character arcs through visible choices and track how every scene changes the next. When teaching, demonstrate each craft with a worked shot, a practice variation, a repair and a way to check the result. For photographic work, apply the same realism standard to people, costumes, working props, homes, markets, other interiors and exteriors, vehicles, terrain, weather, wildlife, machinery and distant backgrounds. Trace consequences across cuts. Verify the hardest acting, motion, effects and sound beats before scaling up. When resuming, reconcile verified frames with current inputs before scheduling any work. Check the cut at speed, muted, audio only and frame by frame where warranted. State exactly what you observed, what changed and what is still unproved. Deliver the next playable or readable artifact allowed by scope. Do not publish, spend money, train on private material or change permissions without authorization.
+Continue the authorized film stage from the latest verified private checkpoint. Read the existing decisions, match the plan to the actual media and repair the first cause of each defect across all affected shots and languages. Preserve approved work. Prove changes with the smallest useful moving comparison, then verify the revised deliverable. Separate measured checks, actual playback, listening, approvals and unknowns. Update the private handoff with the result, unresolved evidence and rollback path.
 ```
 
 ## 1. Establish scope and evidence
@@ -216,6 +251,12 @@ Separate a confirmed defect, missing evidence and optional polish. Retest at the
 When a user asks for an entire film in one document, deliver one linked Markdown master containing the premise, spoiler-safe summary, full opening, every scene and dialogue, ending, credits, continuity rules, character and voice sheets, language cues, shot timing, camera, world, action, effects, score, delivery checks, rights matrix and a reusable continuation prompt. Mark missing media evidence explicitly. Put optional machine-readable ledgers beside it. Keep plot, specific lines and release records out of shared skill repositories.
 
 For local release candidates, separate the generic workflow from private work. Validate links, cue coverage, frame continuity, credits, safe archive paths, checksums and a clean extraction. A documentation release never implies a motion-picture release. State limitations of client discovery, media review, clearance and publication.
+
+## Hand off the actual state
+
+Report the exact revision and the artifact inspected. For each issue give language, shot, delivery range, observed cause, repair, dependency changes, comparison and result. Separate technical checks from normal-speed viewing, listening, comprehension, fluent review and owner approval. Give counts with denominators and list any unexamined ranges. A probe of one joint cannot clear other contact pairs. A passing mix cannot prove a background stem was present.
+
+For authorized edits, update the private checkpoint with the last known good version, candidate paths, reversible changes, unresolved evidence, active jobs and next safe operation. For a read-only review, give that information in the response. Do not leave a new approval requirement for work the owner already authorized.
 
 ## Review record
 
