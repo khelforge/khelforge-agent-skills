@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased
+
+- Route film work by authorization and evidence. Add a read-only plan checker for bilingual scripts, timing, edit splits and credits. Keep missing take timings and unverified edits visible.
+- Add local trials and acceptance tests for UniRig, MapAnything, Hunyuan3D and Poly Haven. Check decoded picture timing, audio coverage, silence and continuous sound on review exports.
+- Add age continuity direction and a cast inventory comparison. Include an animated Blender lighting study and a guide to filming a working object.
+- Add practical modeling, character, environment, animation and sound workshops. Include a working Blender selector and a local PCM checker for missing backgrounds, exact silence and shared event timing.
+- Expand direction and continuity checks across cuts. Add a four-shot exercise and an optional Blender probe with a synthetic control for contact gaps and possible penetration between frames.
+- Add animatic correction instructions for opening clarity, physical contact, sound continuity, intentional silence, titles and multilingual playback. Include a read-only PCM silence exercise.
+- Require finals at the approved rendered pixel size and owner approval for enlarged frames. Add exercises for smoke and fire, aircraft and drones, a short fight, and one line in English and Hindi. Name pores, beds, baskets and rivers in the existing checks.
+- Trace household interactions and market transactions across cameras, including contact, ownership and objects at rest.
+- Extend photographic review to vehicles, working sets, weather, water, wildlife and crowds. Add a Blender exercise for wheel travel and road contact.
+- Add film-production with a production prompt, character and story exercises, practical filmmaking and VFX lessons, tool selection, mandatory rights review and local delivery checks.
+- Teach selective render recovery with a read-only Python example for checking frame records and planning missing ranges.
+
 ## 0.1.0 (release candidate)
 
 - Four reusable skills: evidence-review, regression-testing, failure-state-audit, safe-release.
