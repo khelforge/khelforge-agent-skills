@@ -17,6 +17,8 @@ Start with [model scale and pivots](modeling.md), [body and face controls](chara
 
 Protect the source action. Keep retargeting, animator changes and simulation caches distinguishable. If using multiple tracks in the Nonlinear Animation editor, inspect strip influence, time scaling, extrapolation and duplicate root movement. A correct key can be overridden by a second track.
 
+For a change of era, [rehearse the time jump](cast-continuity.md#cut-across-years) and reset motion history at hard cuts. For an independent four-view exercise, [shoot the animated Index](selector-lighting.md).
+
 ## Animate the selector
 
 Run the [model exercise](modeling.md#build-a-working-deck-selector). The included mechanism keys the pivot. Add the performer on a private duplicate. At 24 fps the interval from frame 1 to 49 is two seconds. Including both endpoint images gives 49 displayed samples.

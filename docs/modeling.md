@@ -34,6 +34,8 @@ Estimate projected size before committing to thousands of parts. If a 250 mm pla
 6. On rigid planar areas, a stable flat polygon can be sufficient. Across curved or bending surfaces, lay loops in the direction of the change and move high-valence poles away from creases. Inspect the final triangulation where highlights or export format matter.
 7. Test open edges, doubled faces, sliver triangles, trapped internal surfaces and coincident overlays. A single fabric sheet and a closed collision shell have different requirements. Keep deliberate construction overlaps documented.
 
+The [Index lighting study](selector-lighting.md) adds a recessed plate, rounded profile, moving grip and controlled reflections. Its frame range and cameras are independent of the following exercise.
+
 ## Build a working deck selector
 
 The [Blender example](../scripts/build_selector.py) builds a small rotary control with a painted housing, seal, faceplate, washers, fasteners, index scale, bearing, moving arm and grip. It is a visual training asset. The internal assembly omits machining details and contains intersecting decorative solids. Use the separate closed grip for the contact exercise.

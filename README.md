@@ -26,6 +26,8 @@ For film review, the [four-shot exercise](docs/film-production-tools.md#direct-a
 | --- | --- |
 | [Model building](docs/modeling.md) | Scale, topology, UVs, materials and an editable [Blender selector](scripts/build_selector.py) |
 | [Characters](docs/characters.md) | Face and body rigs, hands, eyes, skin, hair, garments and worn devices |
+| [Casting across time](docs/cast-continuity.md) | Rehearse age changes, match a time jump and [compare breakdowns](scripts/check_cast.py) |
+| [Product lighting](docs/selector-lighting.md) | Build an [animated Index study](scripts/selector_showcase.py), stage four camera moves and time the mechanical sounds |
 | [Sets and vehicles](docs/worlds.md) | Rooms, markets, crowds, landscapes, moving machinery, transport and weather |
 | [Animation](docs/animation.md) | Blocking, motion curves, retargeting, contact, acting, camera work and secondary motion |
 | [Sound review](docs/sound-review.md) | Compare language mixes, ambience, protected silence and transient timing on local PCM files |

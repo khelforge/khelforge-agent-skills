@@ -2,6 +2,8 @@
 
 Build the performer around actions from the approved script. A believable neutral face is useful only if it can listen, speak, exert force and recover. Use original designs or authorized references. Keep scans, measurements, identity records and likeness permissions private.
 
+When a story spans several ages, [build an age-specific lineup](cast-continuity.md) before transferring animation. Check major roles, doubles, hands, reflections and recurring background performers.
+
 ## Measure the cast together
 
 1. Make one scale stage with a floor line, door, chair, step, railing and a shared prop. Place the complete cast side by side in flat shoes. Compare stature, eye line, sitting height, reach, shoulder width, hand span and stride. Record shoe thickness separately.
