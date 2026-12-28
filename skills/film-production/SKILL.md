@@ -30,6 +30,10 @@ Start with the approved project pipeline. The examples below are alternatives wh
 | Script, continuity, rights | Markdown, CSV, Git for approved text | One master plus cue, shot and rights records. Check IDs, versions and time budgets. Keep restricted files private. |
 | Boards and pacing | Blender cameras, Kdenlive proxies | Time a continuous rough cut with temporary sound. Keep the working frame rate and mark temporary assets. |
 | Cast and wardrobe | MPFB, Blender sculpting, materials, hair and cloth | Save a rigged character with licensed inputs. Test skin, clothing, eyes and hair in motion under neutral light. |
+| Unrigged deforming meshes | UniRig on a duplicate | Verify bind pose, joint placement, weights, retargeting and contacts for each age. Keep rigid mechanisms separate. |
+| Measured locations | MapAnything with the reviewed Apache checkpoint | Solve from overlapping views. Test scale on a second measure and reproject a reserved view. |
+| Prop studies | Hunyuan3D 2.1 where terms and memory allow | Inspect hidden surfaces, retopologize and rebuild grips and joints. |
+| Surface and light references | Poly Haven | Track the asset and license, check scale, reflected light and motion, then reopen with local dependencies. |
 | Body and hand acting | Rigify or existing armature, BVH motion, Blender constraints | Retarget to actual proportions. Verify planted feet, balance and loaded grips against the moving support. |
 | Dialogue and dubs | Microphone and Ardour, or authorized Qwen VoiceDesign and Chatterbox models | Keep one approved identity per role and one WAV per take and language. Review pronunciation, breath and intent. |
 | Facial acting and captions | Blender shape keys, Whisper or faster-whisper, Kdenlive | Correct the transcript and time mouth shapes to each take. Export reviewed captions separately. Recognition cannot prove lip sync. |
@@ -40,6 +44,8 @@ Start with the approved project pipeline. The examples below are alternatives wh
 | Music, Foley and mix | Ardour, Audacity, cleared instruments and samples | Compose original cues, edit clean sources and deliver separate aligned stems. Check speech and intentional silence on actual playback. |
 | Edit and delivery | Kdenlive, FFmpeg, ffprobe | Relink full-resolution sources. Inspect streams and timestamps, decode all required tracks, then watch each finished version. |
 | Release | Rights ledger, checksums, destination review tools | Match approvals to final files. Use YouTube Studio only for authorized actions. Inspect the actual delivered tracks and captions. |
+
+Where a tool improves a shot, run a bounded local trial on cleared inputs and compare with the original in motion. Check code and weight terms separately. Record actual use, skips and rollback. With the repository available, follow `docs/asset-tools.md` for the procedures and use `scripts/check_export.py` for compatible single-language exports. The instructions remain usable without these optional programs.
 
 When a take changes, review the mouth pass, listener, captions and mix for that language. When a cut length changes, recheck both adjoining shots, downstream timing, effects, music, credits and exports. Keep verified unrelated work.
 

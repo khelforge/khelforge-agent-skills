@@ -19,6 +19,8 @@ Use the smallest moving comparison that distinguishes a modeling fault from a mo
 
 When building a new asset within scope, start from cleared references and the hardest required action. Deliver the editable source, control hierarchy, dependencies, proxy mapping, stress test and actual moving proof. An example, temporary rig or practice render must remain labeled as such. Keep private final assets and render authorization separate.
 
+For new geometry, missing rigs, location matching and lighting, use the [asset tool guide](docs/asset-tools.md). Test UniRig for a deforming mesh, MapAnything for overlapping reference views, Hunyuan3D for a cleared shape study or Poly Haven for light and surfaces when appropriate. Prefer measured pivots for machinery. Record what actually ran, what was retained and which trial was skipped. Keep a reversible baseline.
+
 ## Start from the cut the viewer saw
 
 1. Read the project instructions, checkpoint, current production master, approved shot plan, dialogue ledger, sound map and latest review notes. Identify the actual exports by revision, language and digest. Record missing inputs. A prototype, a script and a full animatic serve different purposes.
@@ -145,6 +147,8 @@ Use the [worked sequence](docs/film-production-tools.md#direct-a-fault-across-fo
 - Rebuild changed shots, temporal dependencies, affected mixes, captions and exports only. Invalidate shared work by its actual inputs. Keep a reproducible list of reused outputs. Recheck duration, first and last frames, cadence, chapters, audio offsets and caption coverage on each decoded copy.
 - Save short before and after clips with adjacent action and sound for the opening, each defect class and the title reveal. Screen every revised copy continuously. State whether each check was measured, watched, heard or still needs a person. Sampled stills and automated checks leave playback pending.
 - Keep the previous revision available until the replacement passes. On regression, restore the last good revision for review and preserve the failed evidence. A corrected preview grants no approval for final rendering, publication or release.
+
+For each compatible single-language file, run the [decoded export check](docs/asset-tools.md#check-the-delivered-file) with the actual approved frame count, size, rate and sound intervals. Keep any failed range in the private review log. Check the background stem separately when dialogue could hide missing ambience.
 
 ## Private handoff
 

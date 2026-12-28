@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add local trials and acceptance tests for UniRig, MapAnything, Hunyuan3D and Poly Haven. Check decoded picture timing, audio coverage, silence and continuous sound on review exports.
 - Add age continuity direction and a cast inventory comparison. Include an animated Blender lighting study and a guide to filming a working object.
 - Add practical modeling, character, environment, animation and sound workshops. Include a working Blender selector and a local PCM checker for missing backgrounds, exact silence and shared event timing.
 - Expand direction and continuity checks across cuts. Add a four-shot exercise and an optional Blender probe with a synthetic control for contact gaps and possible penetration between frames.
