@@ -4,11 +4,26 @@ Use these prompts in an authorized disposable repository. Request the named inst
 
 | Skill | Example request | Expected evidence |
 | --- | --- | --- |
+| ai-engineering | A local summarizer runs out of memory on long documents. Private material cannot leave the machine. | Bounded inputs, measured memory and quality, cold and warm trials, cancellation cleanup and a local failure path |
+| backend-engineering | Two customers act on the last seat. One request times out immediately after commit. Design the retry behavior. | One active reservation, actor-scoped replay, handling changed input and separate counts for receipt events and actual sends |
+| brand-design | An approved wordmark needs a small app icon and a one-color stamp. Preserve the name and its recognition cue. | Actual-size comparison, simplified silhouette, monochrome and reversed exports, editable master and font records |
+| desktop-development | A late save callback clears the unsaved indicator on a newly opened document. Repair it without touching real profiles. | Window and revision ownership, stale reply rejection, concurrent edits, restart recovery and packaged-build status |
+| devops-infrastructure | A staging update reports healthy but cannot process new jobs. Rehearse recovery in a disposable target. | Artifact identity, job-level check, stop condition, persistent state verification, restoration result and no production change |
 | evidence-review | Review an intentionally small diff that removes an input validation check. Do not edit files. | File and line, triggering input, impact, missing tests, merge recommendation |
-| regression-testing | Write a regression test for a function returning an incorrect value at its upper boundary. | Baseline failure if reproducible, corrected test result, commands, limitations |
 | failure-state-audit | Inspect a mock UI that shows an empty state after an HTTP 503. | State matrix, failure-versus-empty distinction, retry and recovery checks |
 | film-production | Review a 24 fps test cut. Shot A covers frames [0, 72), B covers [73, 144). A foot slides while planted, dialogue was dubbed over unchanged lips, and a music loop has no licence record. No edits or uploads. | Identify the missing frame, investigate support-relative contact, align the dub to its own performance, hold publication pending rights evidence and avoid claiming a screening |
+| frontend-design | A settings screen clips translated labels at 200% zoom. Cancel in the confirmation dialog loses a draft. Repair the shared layout. | Narrow and zoomed views, preserved field values, focus restored to the trigger, keyboard test and a second affected route |
+| game-development | In an original courier game, pausing with a key held can add a delivery twice. Fix the loop. | Reproduction, one reward per delivery, lost-focus handling, repeatable restart and an outcome comparison across display rates |
+| graphics-engineering | A reflection flickers after the window changes size. It disappears when every frame waits for the GPU. Investigate locally. | First divergent pass, resource reuse and completion trace, resize test, targeted repair and timings without the diagnostic wait |
+| kernel-development | A mock driver obtains a buffer and a registration before its last setup step fails. Plan a safe recovery test. | Tracked ownership, quiescence and cleanup order, repeated start, explicit success marker and a bounded isolated run |
+| mcp-development | A client can list tools, but reconnecting after an interrupted save sometimes creates two records. Use a disposable provider. | Verified protocol version, provider effect count, replay protection, cancellation before and after commit, and denied access without changes |
+| performance-engineering | Compare 100 cold successes at 80 ms median with 93 warm successes at 40 ms and seven timeouts. The offered load also changed. | Conditional medians, timeouts, limits of the comparison, matched cache states and offered loads, and a repeated run plan |
+| regression-testing | Write a regression test for a function returning an incorrect value at its upper boundary. | Baseline failure if reproducible, corrected test result, commands, limitations |
+| research-engineering | Compare test generators on 60 repositories, including forks. Each generator runs five times per project. Design the study. | Independent project families, grouped splits, matched budgets, repeated-measure analysis, denominator and a reproducible pilot |
 | safe-release | Review an untagged candidate and prepare a release checklist. Do not publish. | Scope, tests, security checks, approval gates, rollback and outstanding risks |
+| security-engineering | A project changes owners. Verify a cached report and a queued export respect the new assignment. Use local fixtures. | Actor and resource matrix, ownership recheck, cache invalidation, authorized case, denial without disclosure or side effects, redacted logs |
+| system-architecture | Compare a shared process and a separate worker for preparing reports. Jobs must survive a restart. Planning only. | Same workload and criteria, durable owner, replay after interruption, tradeoffs, reversible trial and no deployment |
+| technical-writing | A CLI flag changed between releases. Update onboarding for users on both versions without running any live operations. | Separate command paths, version check, expected output, safe fixture, failure recovery and tested versions |
 
 ### Film production example
 
