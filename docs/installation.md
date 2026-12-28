@@ -18,6 +18,20 @@ For film-production, the installed file includes the animatic correction procedu
 
 For a full film review, keep the entire reviewed checkout available beside the installed instructions. Compare the checkout and installed SKILL.md byte for byte. Tell the assistant the checkout path for the current session. Review [production review](production-review.md) before using the optional [plan checker](../scripts/check_production_plan.py). A project with just the installed Markdown can use the manual procedure. Never copy private production records into the reusable checkout.
 
+### Selecting workflows
+
+Use the [catalog](../README.md#skill-catalog) to choose a workflow and the [practice cases](examples.md) to check it. Copy each selected directory separately. Avoid replacing an existing client skills directory or copying this entire repository into it.
+
+| Goal | Start with | Add only for the next task |
+| --- | --- | --- |
+| Improve a data-heavy screen | frontend-design | failure-state-audit for recovery paths, backend-engineering for a service change |
+| Add a service boundary | system-architecture | backend-engineering for implementation, security-engineering for access rules |
+| Fix dropped frames in a game | performance-engineering | graphics-engineering for a GPU issue, game-development for simulation behavior |
+| Connect an assistant to a service | mcp-development | ai-engineering for model evaluation, security-engineering for scope checks |
+| Prepare a release | evidence-review | regression-testing for uncovered cases, safe-release for the release decision |
+
+Give the assistant a concrete task and the scope of allowed edits. Verify the requested result using the expected evidence in the exercise. A skill can be used independently of every other workflow in this table.
+
 ### Optional workshops
 
 Keep a separate reviewed checkout of this repository for the [model](modeling.md), [character](characters.md), [environment](worlds.md), [animation](animation.md) and [audio](sound-review.md) exercises. The [selector builder](../scripts/build_selector.py) runs in a fresh Blender session. The [audio checker](../scripts/check_sound.py) uses standard Python and a private map outside the checkout. Neither tool runs during installation. The Blender exercises are separate from Python CI.
@@ -36,4 +50,4 @@ Remove only the copied skill directory after checking it contains no user change
 
 ## Compatibility status
 
-Directory mappings are documentation-based; actual client installation, discovery and behavior have not yet been verified. This is not a vendor endorsement or certification.
+The catalog tests copy each directory into isolated project layouts for Codex and Claude Code. In a separate local check, Codex CLI 0.172.0-alpha.2 discovered all 20 project skills. Discovery confirms that the client listed them. Task execution in that client and discovery in Claude Code and Antigravity remain unverified.

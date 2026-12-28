@@ -1,16 +1,33 @@
 # KhelForge Agent Skills
 
-A small collection of reusable, reviewable engineering and creative workflows for AI coding assistants supporting the [Agent Skills format](https://agentskills.io/specification).
+Reusable engineering and creative workflows for AI coding assistants supporting the [Agent Skills format](https://agentskills.io/specification).
 
-Early-stage release candidate. No production integration, adoption or runtime client compatibility is claimed. See the [v0.1.0 release candidate changelog](CHANGELOG.md).
+Each workflow is an independent Markdown file. Choose the one that fits the task. The collection is an early release candidate. See the [v0.1.0 release candidate changelog](CHANGELOG.md).
+
+## Skill catalog
 
 | Skill | Use case |
 | --- | --- |
-| regression-testing | Verify bug fixes and contract preservation |
-| evidence-review | Review changes and actual verification evidence |
+| [ai-engineering](skills/ai-engineering/SKILL.md) | Evaluate models, inference runtimes, retrieval and privacy-preserving fallbacks. |
+| [backend-engineering](skills/backend-engineering/SKILL.md) | Implement APIs, transactions, background jobs and compatible migrations. |
+| [brand-design](skills/brand-design/SKILL.md) | Create original marks, visual identity systems and tested asset variants. |
+| [desktop-development](skills/desktop-development/SKILL.md) | Handle windows, IPC, file access, packaging and recovery in desktop applications. |
+| [devops-infrastructure](skills/devops-infrastructure/SKILL.md) | Review infrastructure drift, deployment plans and operational recovery. |
+| [evidence-review](skills/evidence-review/SKILL.md) | Review changes and actual verification evidence. |
+| [failure-state-audit](skills/failure-state-audit/SKILL.md) | Distinguish empty data from request failures. |
 | [film-production](skills/film-production/SKILL.md) | Learn, produce and review original films. See the [animatic correction instructions](agent.md) and [practical VFX lessons](docs/film-production-tools.md). |
-| safe-release | Prepare releases with explicit authorization and safeguards |
-| failure-state-audit | Distinguish empty data from request failures |
+| [frontend-design](skills/frontend-design/SKILL.md) | Design responsive pages, forms, navigation and dialogs with accessible interactions. |
+| [game-development](skills/game-development/SKILL.md) | Build playable mechanics, controls, levels and reliable restart behavior. |
+| [graphics-engineering](skills/graphics-engineering/SKILL.md) | Debug render passes, GPU synchronization, resource lifetime and image quality. |
+| [kernel-development](skills/kernel-development/SKILL.md) | Work on boot paths, memory, interrupts and drivers with isolated machine tests. |
+| [mcp-development](skills/mcp-development/SKILL.md) | Implement and test Model Context Protocol tools, resources and transports. |
+| [performance-engineering](skills/performance-engineering/SKILL.md) | Profile latency, throughput, memory and resource use under matched conditions. |
+| [regression-testing](skills/regression-testing/SKILL.md) | Verify bug fixes and contract preservation. |
+| [research-engineering](skills/research-engineering/SKILL.md) | Design empirical studies, reproducible experiments and literature comparisons. |
+| [safe-release](skills/safe-release/SKILL.md) | Prepare releases with explicit authorization and safeguards. |
+| [security-engineering](skills/security-engineering/SKILL.md) | Enforce access boundaries and verify protective controls using synthetic fixtures. |
+| [system-architecture](skills/system-architecture/SKILL.md) | Compare component boundaries, ownership, reliability and migration options. |
+| [technical-writing](skills/technical-writing/SKILL.md) | Produce verified tutorials, API references, migration guides and runbooks. |
 
 ## Use
 

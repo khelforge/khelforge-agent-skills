@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add 15 portable workflows covering web and service design, defensive engineering, kernels, architecture, games, graphics, desktop applications, operations, performance, branding, documentation, research, AI and MCP.
+- Link each workflow from the catalog, add an independent practice scenario for each one and check catalog coverage and project-local copies in CI.
 - Route film work by authorization and evidence. Add a read-only plan checker for bilingual scripts, timing, edit splits and credits. Keep missing take timings and unverified edits visible.
 - Add local trials and acceptance tests for UniRig, MapAnything, Hunyuan3D and Poly Haven. Check decoded picture timing, audio coverage, silence and continuous sound on review exports.
 - Add age continuity direction and a cast inventory comparison. Include an animated Blender lighting study and a guide to filming a working object.
