@@ -11,6 +11,20 @@ Use these instructions when a filmmaker asks for a correction pass on an existin
 
 Record each complaint against the affected ranges and search the rest of the film for the same fault. Review each language at normal speed with its actual sound and captions. Use muted and audio-only passes to isolate causes. If playback or the source is unavailable, keep that review open and continue the checks that are possible.
 
+## Direct the correction pass
+
+Start with the earliest moment where the viewer loses the thread. A confusing reaction may originate in a missing look two shots earlier. A floating tool may come from a bad attachment in a previous shot. Trace the cause before changing a later symptom.
+
+| Pass | Work at this stage | Evidence to keep |
+| --- | --- | --- |
+| Story and edit | Identify the choice, its cost and the change that carries into the next scene. Compare a short alternative against the original at equal loudness. | First misunderstood beat and a fresh retelling |
+| Blocking and acting | Use simple geometry, audible dialogue, readable hands and a stable camera. Solve direction, weight and intent. | Continuous action across the cut from the viewing camera and a diagnostic angle |
+| Picture and world | Check the same action with costume, hair, moving background, practical light, effects and lens treatment. | Clean and finished moving excerpts at the same time and size |
+| Sound and language | Track the room under every line, identify the lead sound, check each dub against its own performance and inspect the actual captions. | Aligned stems and a decoded clip from each language |
+| Continuity | Screen the rebuilt sequence in context, then the full revision. Check new problems introduced upstream and downstream. | Exact versions, reviewed intervals, unresolved defects and rollback files |
+
+Keep a private row for each cut. Record the outgoing action and sound, the first meaningful detail after the cut, the information the audience now has, and what changes if the shot disappears. Use this to diagnose repetition or a missing link. Preserve deliberate pauses, disorientation and dramatic irony when the approved story calls for them.
+
 ## Make the opening understandable
 
 Watch from the first frame through the first change of time or place without reading the synopsis. Reconstruct the sequence using only what a viewer can see or hear.
@@ -23,6 +37,30 @@ Watch from the first frame through the first change of time or place without rea
 | Transition | Carry one distinctive gesture, object or framing across the cut. Use an approved time cue if the visual match alone is ambiguous. | Who are we following now and how much time has passed? |
 
 Preserve any mystery about the underlying cause. Fix staging, contrast, sound perspective and reading time first. Keep dedication and title text readable in each language. Propose any new exposition separately. Ask an unbriefed viewer to retell the opening in their own words. Record misunderstandings and the exact cut reviewed. An editor's prediction cannot stand in for this test.
+
+### Diagnose where the opening fails
+
+- **The viewer remembers the event but cannot name the person affected.** Show the relationship through a repeated behavior before the interruption. Hold the listener's reaction long enough for the consequence to register. Check whether titles compete with the decisive look.
+- **The viewer hears danger but sees no change.** Establish a moving part or reflected light in its normal state. Repeat the framing when it changes. Let an affected person respond to that specific change. Test the sequence muted.
+- **The viewer thinks the next scene follows immediately.** Compare wardrobe, surroundings, object wear, a repeated gesture and any approved time card. Carry one recognizable detail through the cut and let another reveal elapsed time. Check that a continuing sound does not imply continuous action by mistake.
+- **The viewer thinks a later exception breaks a rule.** Reconstruct the first demonstration, the exception and the payoff side by side. Show the relevant difference in place, equipment or behavior before it matters. When a barrier matters, put the effect and the protected side in one readable composition.
+
+For a fresh screening, ask for a retelling before providing names or explaining rules. Record the first point of confusion using the viewer's own words. A second viewing by the same person tests whether a clue is discoverable. Use a new unbriefed viewer to test first impressions after a repair.
+
+## Direct the performance across the cut
+
+1. Write the immediate objective of each person in the scene. Mark when the speaker commits, when the listener understands and when the audience can tell. Give each change a visible consequence such as a grip stopping halfway, a glance away or a delayed reply. Avoid a gesture on every word.
+2. Watch the listener alone. Check the actual target of the gaze, convergence at close range, head follow, breath and recovery. Vary blink timing with attention. Verify that nobody reacts to a sound or disclosure before they could perceive it unless the script establishes prior knowledge.
+3. Match the acting to the selected take. Mark breaths, stressed syllables, lip closures, contact sounds and overlaps. Compare jaw, cheeks and tongue through the whole phrase. Test the silent lead-in and return to rest. Keep the speaker listening after their line ends.
+4. For a dub, preserve the intent, form of address, interruption, reaction and physical sync points. If the meaning lands later, adjust the localized take or face timing within the approved cut. Escalate changes to story timing. Keep the review for each language separate.
+5. With captions enabled, check the fastest exchange, longest translated line, darkest shot, tightest face and every on-screen notice. Break lines by meaning. Preserve combining marks, names and speaker identity. Retest on a small screen and prevent text from giving away a reveal early.
+
+## Make camera movement and geography legible
+
+- Draw a small overhead map for a difficult sequence. Mark entrances, light sources, action axis, eyeline targets and the travel of each actor and prop. Check screen direction through a reverse. If the camera crosses the axis, show the crossing or re-establish the new geography.
+- Name what a move reveals or withholds. Compare a locked view with the move from the same start. Check acceleration, landing, horizon, foreground clearance and the moment the eye reaches the subject. Let focus travel to the relevant depth without repeatedly searching.
+- Track the point of attention at the cut. If a viewer misses the handoff, compare the outgoing and incoming silhouettes, contrast, gaze direction and action phase. Test earlier and later cuts using handles in a private alternate. Keep approved duration and sync points intact.
+- For fast action, screen once without shake, motion blur or particles. Establish who initiates, where force lands, which support takes the load and where each person recovers. Restore the effects one at a time and retest readability at normal speed.
 
 ## Distinguish a place from the film title
 
@@ -38,6 +76,32 @@ Preserve any mystery about the underlying cause. Fix staging, contrast, sound pe
 4. For a hidden action with sound geometry, adjust staging or framing to separate silhouettes. Keep faces, headroom, sightlines, hands and essential props readable. Never conceal a collision with a crop, darkness, blur or a subtitle.
 5. Check the repaired motion on the preview rig and repeat on the detailed rig when available. Mark untested versions pending. Retest every use of a changed shared rig, animation routine or prop, including reverse shots.
 
+### Debug a difficult grip
+
+| Symptom | Inspect first | Repair and confirm |
+| --- | --- | --- |
+| Thumb disappears inside a handle | Evaluated skin after retargeting, corrective shapes and subdivision | Fit the thumb pad to the actual surface. Check opposing fingers individually under load. |
+| Prop jumps at pickup | World transforms immediately before and after switching parents | Match the incoming transform and velocity. Blend influence without driving the prop twice. |
+| Two people seem to own the same prop | Giving grip, receiving grip and the frame where the load transfers | Allow a brief shared hold. Keep one continuous object path and show the giver releasing after support arrives. |
+| A planted foot swims on a vehicle | Heel and toe positions relative to the moving floor | Pin the loaded area, then roll through the toe. Preserve vehicle motion and body balance. |
+| Sleeve cuts the wrist only in motion | Interpolated poses, cloth cache, collision thickness and shutter interval | Correct the source path or simulation. Rebuild with preroll and inspect fractional frames around contact. |
+| A hand vanishes behind a face | Depth view, opposite angle and silhouette of the delivery camera | Separate the action in time or space. Recheck that the same gaze and intent survive the repair. |
+
+For a closed prop, use the optional [Blender contact exercise](docs/film-production-tools.md#inspect-a-moving-grip-in-blender) on one intended contact patch at a time. Pair it with the [drift test](docs/film-production-tools.md#a-measurable-contact-test). Record the tolerances and the reason for them. Sample the actual motion between keys. A clean numerical result leaves unsampled surfaces, camera visibility and acting to visual review.
+
+## Make effects change the world
+
+Trace one cause through the foreground, middle distance, background and soundtrack. Keep a record of what returns to normal and what stays changed. Use the approved rules of the world for impossible effects.
+
+| Event | Visible response | Continuity check |
+| --- | --- | --- |
+| Light or power change | Source, cast shadow, bounce on skin, reflection in glass and any residual glow | Compare both angles with exposure held fixed. Check that unrelated sources retain their own behavior. |
+| Impact or heavy movement | Anticipation, compression, recoil, displaced objects, dust and settling | Match direction, mass, reaction delay, contact sound and the final resting place through the next cut. |
+| Rain, wind or spray | Shelter boundaries, cloth and hair response, wet edges, runoff and disturbed surfaces | Carry wetness and wind direction across reverses. Change sound perspective when moving indoors. |
+| Moving crowd or vehicle | Individual routes, wheel contact, boarding, passengers, braking and bystanders | Track a recognizable extra or object through occlusion. Check speed, spacing, reflections and the absence of looping resets. |
+
+Compare a clean render, effects only and the composite over consecutive frames. Inspect hair edges, depth overlaps, contact shadows, reflected movement, motion vectors, exposure pumping and denoiser shimmer. Compare the encoded result with the source at equal scale. If the defect first appears after encoding, investigate the export before rebuilding a scene.
+
 ## Restore the world behind the dialogue
 
 Spot every interval against picture. Mark ordinary ambience, deliberately reduced perspective, unscored action and protected digital silence separately. An instruction to leave out music still allows the sounds of the room.
@@ -49,6 +113,15 @@ Spot every interval against picture. Mark ordinary ambience, deliberately reduce
 
 For repeatable checks, use the workshop exercises on [background gaps](docs/film-production-tools.md#find-a-missing-background-under-speech) and [protected silence](docs/film-production-tools.md#check-a-protected-interval-for-digital-silence). Keep the results beside the private cut.
 
+### Build a continuous sound perspective
+
+1. Walk through the scene by ear. For each change of viewpoint, record the space, distance, barrier, continuing sounds, new sounds and the one detail the listener should notice. A room can remain alive while its dominant machine stops.
+2. At each transition, decide whether the incoming sound starts early, the outgoing sound carries over or the perspective changes exactly on the cut. Check the transition with the score muted. Keep a hard break where the story calls for one.
+3. Compare the original score entrance, a delayed entrance and an unscored pass at matched listening level. Choose the version that best supports the decision on screen. Preserve the room under the music. Remove a cue that masks an important clue or predicts the turn too soon.
+4. Compare language mixes at the same picture event. If one loses ambience, inspect the dialogue sidechain, gain automation and effects returns during that actual take. Check consonants, soft reactions and effects after mono summing. Listen to the exported track selected by the player.
+
+Use the [worked sequence](docs/film-production-tools.md#direct-a-fault-across-four-shots) to practise a complete repair from setup through playback.
+
 ## Rebuild and verify
 
 - Reconcile every spoken cue against each language ledger. Check listener reactions, pronunciation, lip sync, subtitle timing, line breaks, script shaping and closing notices. Keep text clear of faces, actions and signs. Obtain a fluent review for each dub and label temporary voices.
@@ -57,6 +130,8 @@ For repeatable checks, use the workshop exercises on [background gaps](docs/film
 - Keep the previous revision available until the replacement passes. On regression, restore the last good revision for review and preserve the failed evidence. A corrected preview grants no approval for final rendering, publication or release.
 
 ## Private handoff
+
+Separate a blocking defect, an unreviewed item and a polish suggestion. Hold the affected version for a broken causal link, impossible contact, lost line, missing sound, protected silence leak, unreadable title or other failed acceptance criterion. A missing playback review remains open. Describe optional refinements separately so they cannot hide a blocker.
 
 Use the existing issue tracker or a table with one row per defect and affected version.
 

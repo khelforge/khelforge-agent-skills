@@ -18,6 +18,8 @@ Review a skill's `SKILL.md` first. Copy its entire directory to a skill location
 
 See [installation instructions](docs/installation.md), [practical examples](docs/examples.md) and the [release checklist](docs/release-checklist.md).
 
+For film review, the [four-shot exercise](docs/film-production-tools.md#direct-a-fault-across-four-shots) connects acting, sound and editing. The optional [Blender grip check](docs/film-production-tools.md#inspect-a-moving-grip-in-blender) includes a synthetic scene for testing contact between frames. Both are separate from the portable instructions.
+
 ## Verify locally
 
 Use a maintained Python version (CI targets 3.11 and 3.14) and Git. No third-party Python packages are needed.

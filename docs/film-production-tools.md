@@ -36,6 +36,23 @@ Start with the existing versions. Check a feature on the installed build before 
 
 **Dialogue exercise.** Record two authorized readings of “Take it.” In one she orders, in the other she almost apologizes. Keep the listener reaching. Mark the actual stressed syllable and the delay before the swimmer responds. Use the take that changes what the swimmer does. Test the silent version. For a dub, translate intention, give the performer a natural breath and measure that new take. A twelve-frame overrun costs half a second here. Try a pickup or an earlier offscreen entry before moving the splash.
 
+### Direct a fault across four shots
+
+Try this separate ten-second exercise on the same ferry before departure. A mechanic hears the workshop compressor cut out and chooses a hand tool. The audience should understand the failure without a line explaining it. Shoot a temporary version with the compressor missing throughout, the tool hidden on pickup and the mechanic looking toward the wrong wall. Keep the broken cut for comparison.
+
+The example uses 24 fps, zero-based frames and exclusive ends. The time allocations are proposed for this exercise. Preserve an existing film's approved timing.
+
+| Picture frames | Camera and performance | Sound and physical state | Test the cut |
+| --- | --- | --- | --- |
+| 0–60 | A wide view connects a running motor on the left, the mechanic and a bench on the right. Show a loose tag vibrating on the housing. | Motor buzz and deck vibration sit over distant water. A trainee starts a line. | Can a viewer point to the working machine and the person who needs it? |
+| 60–108 | In a closer view, a relay opens. The fan coasts down, the tag settles and the mechanic looks left. | Relay click, falling motor pitch, then the same water under the rest of the line. | With eyes closed, can the listener hear which sound ended? Does either dub lose the water? |
+| 108–180 | Follow the gaze back to the bench. Show the thumb finding a wrench, fingers closing and the other hand steadying the work. | The sleeve brushes the bench. Metal scrapes only when the tool moves. Let the breath interrupt the reply. | Step through the grip. Keep the wrist relaxed until load transfers. Confirm a continuous path into the next angle. |
+| 180–240 | In the reverse, the nut turns, resistance releases and the trainee takes over. The motor stays still behind them. | Match the ratchet to its actual action. Retain the exterior sound and hold back music for this comparison. | Does the viewer understand the workaround? Does the prop stay in the same hand until the transfer? |
+
+**Rehearse the failure.** Move the relay sound earlier in a disposable edit. The look may now feel late. Restore sync and try obscuring only the tag. If the loss of motion becomes unreadable, change the contrast behind the tag. Then remove the exterior bed under just one language and run the [background check](#find-a-missing-background-under-speech). Revert each deliberate fault before the next experiment.
+
+**Review.** Compare the two complete cuts at matched level. Ask a fresh viewer what stopped and why the mechanic reached for the wrench. Record the earliest incorrect inference and its frame range. Check the hearing, movement and picture evidence separately. Save the complete transition in the private review copy.
+
 ### Write a character through three decisions
 
 **First pass.** The pilot is brave. She throws a sling. That description gives the actor little to play. Give her a reason to wait and a visible way to change her mind.
@@ -99,6 +116,43 @@ print("Maximum drift in scene units", max((p - points[0]).length for p in points
 ```
 
 For the control, parent the marker to the moving deck and leave the local position fixed. Repeat with 0.02 units of local sideways motion from frame 12 to 24. Expect near zero, then about 0.02. Choose a working tolerance from subject scale and projected image size. A constant gap above the deck can still give zero drift. Check contact height, shadow and visible skin or shoe deformation separately.
+
+### Inspect a moving grip in Blender
+
+The [optional local probe](../scripts/blender_contact.py) measures a patch of evaluated skin or cloth against a closed prop. Use the drift exercise above to check sliding separately. Review the Python source before running it. Work on a trusted, disposable copy under the project's local resource limits. The probe changes scene time temporarily and restores it in a `finally` block. It never saves the scene. Avoid scenes with frame-change side effects or missing simulation caches.
+
+**Try the control first.** From a reviewed repository checkout, run the [synthetic exercise](../tests/blender_contact_scene.py) in its own fresh background process. It needs Blender, uses factory geometry and requires no movie files.
+
+```sh
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python tests/blender_contact_scene.py
+```
+
+The exercise rotates and translates a cube under a deforming contact pad. Frames 1 and 2 touch. At frame 1.5 the pad enters by 2 mm. At frame 3 it lifts by 3 mm. The test compares whole-frame and half-frame samples, checks the unit conversion and verifies time restoration after a missing group. These measurements describe the artificial control only.
+
+**Prepare one real contact.**
+
+1. Pick a short interval where one finger should bear weight. Map the editorial frames through the actual retime and handles to Blender's timeline. For a one-to-one shot starting at editorial frame 100 and Blender frame 1, editorial `[111, 124)` maps to Blender `[12, 25)`. Keep approach, deliberate release and a change of support outside this test.
+2. In a private test copy, give the intended pad vertices a distinct vertex group, for example `ThumbPad`. All positive weights participate. Use a separate group for the index finger. Check it on the evaluated mesh after skin deformation and modifiers. Prefer stable topology and inspect the same pose in the delivery rig.
+3. Use one closed mesh for the target, with outward normals, positive world determinant and no overlapping shells. Check scene unit scale against a known dimension. Confirm that the background session evaluates the correct view layer, caches and poses. If disabled drivers or missing dependencies change them, keep the test unverified.
+4. Set independent tolerances from the actual surface softness, mesh precision, object scale and projected size. The numbers below only illustrate the command. Use the checkout as the working directory and substitute a real path and object names. Keep output in the private workspace.
+
+```sh
+blender --background --factory-startup --disable-autoexec /path/to/private-copy.blend \
+  --python-exit-code 1 --python scripts/blender_contact.py -- \
+  --source Glove --group ThumbPad --target Handle \
+  --start 12 --stop 25 --substeps 2 --gap-mm 1 --penetration-mm 0.5
+```
+
+Require successful execution and a final `CONTACT_SUMMARY`. Each `CONTACT` line contains JSON. The sample time is `frame + substep / substeps`. The example produces 26 samples from 12 through 24.5. The reported vertex is the evaluated vertex with the lowest signed distance in the group. Check the flagged count separately from the process exit status.
+
+| Reading | Interpretation | What to inspect |
+| --- | --- | --- |
+| `possible_penetration` | At least one sampled point is farther inward than allowed. | Check the flagged point, nearby faces, opposite camera angle, constraint blend and intended compression. |
+| `possible_gap` | Even the closest sampled point is beyond the allowed gap. | Check the contact interval, pivot, lost constraint, rig scale and shape of the glove. |
+| `within_limits` | The sampled patch met the two numerical limits at that instant. | Check the rest of the grip, sliding, force, shadows and visibility. |
+| Missing summary or an error | The run is incomplete. | Verify mesh validity, group, object mode, active layer, scale, frame mapping and evaluated topology before repeating. |
+
+**Limits.** The sign comes from the nearest face normal. Sharp corners, concavities, degenerate faces and self-intersections can give misleading values. Vertex samples can miss intersecting edges, other body parts and motion between samples. The probe cannot establish object ownership, believable compression, the visibility of an action or complete collision freedom. Confirm candidates in moving picture and a diagnostic view before editing.
 
 ## 3. Build a place that responds
 

@@ -153,6 +153,17 @@ For a correction request, repair the authorized preview in a new private revisio
 5. Map ambient beds, Foley, dialogue, effects, music and intentional quiet per interval. Solo backgrounds under speech and between lines. Trace missing sound through routing and each decoded export. Restore perspective and transitions. Leave unscored passages unscored. Check protected silence sample by sample on every channel of the master and aligned decodes, including a listening check on both sides.
 6. Rebuild affected dependencies under the project guards. Check every cue, translated glyph, caption, face and essential action. Screen each revised language continuously with sound, muted and audio only. Save before and after clips, exact ranges, measured results, actual viewing and listening coverage, fluent review status and rollback location. Leave unobserved checks pending. A still sequence or passing encode cannot close a motion, sound or comprehension issue.
 
+### Trace the first failure across cuts
+
+Work backward from the first confusing frame or missing sound to the earliest incorrect state. Keep an outgoing and incoming record of action phase, gaze target, screen direction, light, prop ownership, audible space and audience knowledge. Repair one cause at a time. Compare the complete transition at matched playback level.
+
+- **Story and camera.** For a missed decision, separate the stimulus, recognition, choice and consequence. Test the listener's performance and the direction of attention with the sound off. For a confusing exception to a rule, show what differs before the exception matters. Test new viewers without explaining the intended reading.
+- **Contact.** Inspect each loaded finger separately against the moving prop. Test the evaluated skin at fractional frames through constraint changes. Distinguish local sliding, inward penetration, an air gap and a camera obstruction. Check handoffs for a continuous object path as the load changes hands. The optional repository exercise in `docs/film-production-tools.md` measures signed distances on a closed mesh. Treat results as candidates for visual inspection.
+- **World and effects.** Compare clean motion, effects and the finished composite on identical frames. Follow a change through reflected light, shadows, material response, displaced objects, environmental sound and what stays changed in the next shot. Verify recovery in motion.
+- **Mix and localization.** Listen across each transition without score. Keep the continuing space audible when one device stops, except during a directed change of perspective or silence. Check the language-specific take, reaction, caption and background automation together. An alternate dub can change the timing of a clue.
+
+Separate a confirmed defect, missing evidence and optional polish. Retest at the original failure time and on either side, then in context. Record the exact version and evidence before closing a finding.
+
 ### Resume a render
 
 1. **Inspect before starting.** Resolve the approved revision, active worker, lock, output paths and last committed frame records. If a worker is active, observe it. If ownership is unclear, hold the queue. Never start a competing job, clear a lock on age alone or interrupt unrelated work.
