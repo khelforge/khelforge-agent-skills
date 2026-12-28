@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add practical modeling, character, environment, animation and sound workshops. Include a working Blender selector and a local PCM checker for missing backgrounds, exact silence and shared event timing.
 - Expand direction and continuity checks across cuts. Add a four-shot exercise and an optional Blender probe with a synthetic control for contact gaps and possible penetration between frames.
 - Add animatic correction instructions for opening clarity, physical contact, sound continuity, intentional silence, titles and multilingual playback. Include a read-only PCM silence exercise.
 - Require finals at the approved rendered pixel size and owner approval for enlarged frames. Add exercises for smoke and fire, aircraft and drones, a short fight, and one line in English and Hindi. Name pores, beds, baskets and rivers in the existing checks.

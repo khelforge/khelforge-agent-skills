@@ -10,6 +10,8 @@ Use film-production to teach me this sequence at my current level. Choose the sm
 
 ## Choose a path
 
+For step-by-step asset work, start with the [model and material guide](modeling.md). Continue with [characters](characters.md), [sets and vehicles](worlds.md) and the [animation workshop](animation.md). Use the [local sound review](sound-review.md) for repeatable comparisons across language mixes.
+
 | Job | Start with | Pass forward | If unavailable |
 | --- | --- | --- | --- |
 | Write or review | Private Markdown, CSV, timecoded notes | Scene, shot, line, sound and rights IDs | Read aloud and time a paper edit |

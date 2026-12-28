@@ -20,6 +20,16 @@ See [installation instructions](docs/installation.md), [practical examples](docs
 
 For film review, the [four-shot exercise](docs/film-production-tools.md#direct-a-fault-across-four-shots) connects acting, sound and editing. The optional [Blender grip check](docs/film-production-tools.md#inspect-a-moving-grip-in-blender) includes a synthetic scene for testing contact between frames. Both are separate from the portable instructions.
 
+## Film workshops
+
+| Workshop | Practical outcome |
+| --- | --- |
+| [Model building](docs/modeling.md) | Scale, topology, UVs, materials and an editable [Blender selector](scripts/build_selector.py) |
+| [Characters](docs/characters.md) | Face and body rigs, hands, eyes, skin, hair, garments and worn devices |
+| [Sets and vehicles](docs/worlds.md) | Rooms, markets, crowds, landscapes, moving machinery, transport and weather |
+| [Animation](docs/animation.md) | Blocking, motion curves, retargeting, contact, acting, camera work and secondary motion |
+| [Sound review](docs/sound-review.md) | Compare language mixes, ambience, protected silence and transient timing on local PCM files |
+
 ## Verify locally
 
 Use a maintained Python version (CI targets 3.11 and 3.14) and Git. No third-party Python packages are needed.

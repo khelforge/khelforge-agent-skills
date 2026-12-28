@@ -16,6 +16,10 @@ Codex and Antigravity may share the same project directory. Install only once th
 
 For film-production, the installed file includes the animatic correction procedure, a short exercise and a tool map. For a detailed correction pass, explicitly give the assistant [agent.md](../agent.md) from the same revision as a reference. Copying only the skill directory leaves this optional file in the repository. Keep any existing project instructions intact. For the extended workshop, provide the [tool guide](film-production-tools.md). Keep the production master, media and rights records in your private workspace.
 
+### Optional workshops
+
+Keep a separate reviewed checkout of this repository for the [model](modeling.md), [character](characters.md), [environment](worlds.md), [animation](animation.md) and [audio](sound-review.md) exercises. The [selector builder](../scripts/build_selector.py) runs in a fresh Blender session. The [audio checker](../scripts/check_sound.py) uses standard Python and a private map outside the checkout. Neither tool runs during installation. The Blender exercises are separate from Python CI.
+
 ### Optional Blender contact check
 
 Use the [grip exercise](film-production-tools.md#inspect-a-moving-grip-in-blender) from a separate reviewed checkout. The [probe](../scripts/blender_contact.py) and [synthetic control](../tests/blender_contact_scene.py) use Blender's bundled Python and stay outside the installed skill. The exercise is opt-in. It requires no add-on or change to Blender preferences. Keep local scene paths and measurements private. If Blender is unavailable, use the manual contact and camera review in [agent.md](../agent.md) and mark the geometry measurement unverified.

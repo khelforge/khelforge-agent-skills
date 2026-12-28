@@ -2,6 +2,21 @@
 
 Use these instructions when a filmmaker asks for a correction pass on an existing cut. Work inside the authorized private film project. Apply the repairs there when edits are authorized. Keep the screenplay, shot records, media, machine details and review evidence out of this repository.
 
+## Choose the right repair
+
+Use the smallest moving comparison that distinguishes a modeling fault from a motion, camera or mix fault. Keep the same time range, framing and output scale while changing one variable. Follow the linked workshop for the affected department.
+
+| Viewer report | Isolate first | Repair and evidence |
+| --- | --- | --- |
+| A person cannot reach the controls | Compare body scale, seat, footwear, floor, grip centre and camera perspective in an unposed lineup. | [Construct the character](docs/characters.md). Keep the skeleton lengths stable and test the full reach in costume. |
+| A tool passes through the hand | Compare the rest geometry and evaluated pose with the actual contact surface. | [Build the model](docs/modeling.md) and [animate the grip](docs/animation.md#animate-the-selector). Match parent spaces before changing constraint weights. |
+| A face changes identity during speech | Compare the neutral mesh, the expression without lighting and the graded moving result. | [Test the face rig](docs/characters.md#face-rig-exercise). Check combined shapes and each language take. |
+| A room, vehicle or crowd feels lifeless | Follow one cause across the entire shot and the reverse. | [Build the location](docs/worlds.md). Carry the load, ownership, travel, weather and acoustic response forward. |
+| Motion looks stiff or weightless | Hide effects and compare the support, body arc, acceleration and release with the cleared reference. | [Rebuild the action](docs/animation.md). Inspect normal speed, planted frames, interpolated poses and recovery. |
+| A dub loses the room or arrives late | Check track selection and compare the aligned mix with its isolated background stem. | [Check the language versions](docs/sound-review.md). Locate the first faulty sample range and listen after the fix. |
+
+When building a new asset within scope, start from cleared references and the hardest required action. Deliver the editable source, control hierarchy, dependencies, proxy mapping, stress test and actual moving proof. An example, temporary rig or practice render must remain labeled as such. Keep private final assets and render authorization separate.
+
 ## Start from the cut the viewer saw
 
 1. Read the project instructions, checkpoint, current production master, approved shot plan, dialogue ledger, sound map and latest review notes. Identify the actual exports by revision, language and digest. Record missing inputs. A prototype, a script and a full animatic serve different purposes.

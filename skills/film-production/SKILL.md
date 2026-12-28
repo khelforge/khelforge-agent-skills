@@ -84,6 +84,20 @@ Apply this production rule at intake, before each new use and again at delivery.
 
 ## 3. Cast and direct people
 
+### Build assets for the performance
+
+1. Begin with the closest planned camera, an agreed scale reference, moving envelope and most difficult contact. Place the cast, seats, ground, tools and route in a shared blockout. Test the full action before detailing the mesh.
+2. Separate rigid pieces by real pivot, sliding axis or attachment. Fit surface loops to actual bends. Test silhouette, topology, normals, UV stretch, material response and wear under a moving light. Give the proxy and final asset matching landmarks, roots, grip offsets and control semantics.
+3. Build a performer in stages. Test skull and eye placement, lid closure, mouth interior, finger opposition, shoulder reach, foot roll and combined expressions. Check skin, garment layers, rigid devices and groom in motion. Keep a neutral lineup and moving deformation tests.
+4. For a location, follow doors, stock, weather, utility states, individual crowd routes and working vehicles across the reverse. Let objects keep a changed state. Build what the action, camera, reflections and sound actually need.
+5. Preserve the native editable file. Reopen and test the heaviest pose, proxy swap, caches, effects and external dependencies. Record the asset version and the observed limitations.
+
+### Animate in passes
+
+Block the decision and consequence with stepped keys. Add breakdowns that define the motion path, then inspect the curves for unintended stops or overshoot. Match world pose and velocity before a space switch. Check planted contact in support space and balance in world space. Retarget by elapsed time, repair contacts and preserve the source. Direct the eyes and listener before polishing lip shapes for each language. Add secondary motion after the driving action works. Review a clean view, a diagnostic angle and the final composite across both cuts.
+
+When the complete repository is available, consult `docs/modeling.md`, `docs/characters.md`, `docs/worlds.md`, `docs/animation.md` and `docs/sound-review.md` for practical exercises. The example selector and audio checker are optional local tools. Review them before use. Keep private scenes, sound maps and reports out of this repository.
+
 - Design identity sheets with age, scale, proportions, posture, voice, gaze, asymmetry, habitual gesture, relationship to touch and change under stress. Include extras, offscreen voices, children, machines and crowd reactions. Respect performer consent, access needs and age-appropriate direction.
 - Review the same face in front, profile, three-quarter, movement and neutral light. Check skull and jaw landmarks, eyelid contact, gaze convergence, wet line, tear ducts, teeth, tongue, pores, skin variation, hair roots, brows and cloth fit. Use scale-correct light transport and varied roughness. Preserve real texture through grading. Reject plastic highlights, floating hair, doubled eye rotations, face drift or emotion read backwards.
 - Test a thought before a line, interruption, swallow, listening hold and a restrained emotion change. Let gaze, breath, shoulders and hands react to information. Animate the listener. Time purposeful stillness. Capture authorized body and face reference where useful. Retarget to actual limb lengths, then correct contacts and silhouette by hand.
@@ -132,6 +146,8 @@ Apply this production rule at intake, before each new use and again at delivery.
 - Design original motifs for competing ideas, then a cue sheet with entry, exit, perspective, instrumentation and silence. Separate dialogue, ADR, Foley, effects, atmospheres, music and music-and-effects exports. Time transient effects against visible impacts and plausible distance. Check dialogue on headphones, speakers, mono and quiet playback. Measure loudness and true peaks on final decodes. Keep an unclipped master.
 
 ### Spot music and small sounds
+
+When comparing language versions, check the bed independently under dialogue. Compare common physical events using isolated transient windows at several points. Record missing hits, a fixed offset and changes in offset separately. Verify sample origins and codec delay before editing sync. Use approved zero intervals for exact silence. Missing stems or timing references leave those checks open.
 
 Run the cut once without score. Mark the exact frame a character learns something, then the frame the audience learns it. Decide whose point of view leads. Choose score, music in the scene, both, effects and dialogue only, or intentional silence for every interval. Split a shot when the decision changes. Background music earns its entry by changing the reading of a beat. Test an earlier entrance, a later entrance and no music at matched playback level.
 
