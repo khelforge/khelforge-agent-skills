@@ -7,6 +7,11 @@ class SecurityPolicyTests(unittest.TestCase):
     def test_normal_skill(self):
         self.assertEqual(check_file("skills/demo/SKILL.md", "100644", b"Safe text"), [])
 
+    def test_skill_reference(self):
+        path = "skills/demo/references/guide.md"
+        self.assertEqual(check_file(path, "100644", b"Safe text"), [])
+        self.assertTrue(check_file(path, "100755", b"Safe text"))
+
     def test_environment_file(self):
         self.assertIn("environment file", check_file(".env.local", "100644", b""))
 
@@ -14,7 +19,20 @@ class SecurityPolicyTests(unittest.TestCase):
         self.assertTrue(check_file("scripts/demo.py", "100755", b""))
 
     def test_skill_attachment(self):
-        self.assertIn("unexpected skill attachment", check_file("skills/demo/run.sh", "100644", b""))
+        for path in (
+            "skills/demo/run.sh",
+            "skills/demo/guide.md",
+            "skills/demo/assets/guide.md",
+            "skills/demo/references/run.sh",
+            "skills/demo/references/guide.md.sh",
+            "skills/demo/references/data.json",
+            "skills/demo/references/.hidden.md",
+            "skills/demo/references/SKILL.md",
+            "skills/demo/references/nested/guide.md",
+            "skills/demo/skills/other/references/guide.md",
+        ):
+            with self.subTest(path=path):
+                self.assertIn("unexpected skill attachment", check_file(path, "100644", b""))
 
     def test_private_key(self):
         data = b"-----BEGIN " + b"PRIVATE KEY-----"

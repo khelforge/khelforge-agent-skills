@@ -64,14 +64,16 @@ class CatalogTests(unittest.TestCase):
             for client in (".agents", ".claude"):
                 for name, source in self.paths.items():
                     with self.subTest(client=client, skill=name):
+                        files = {source / "SKILL.md", *source.glob("references/*.md")}
                         self.assertEqual(
-                            [p.name for p in source.iterdir()], ["SKILL.md"]
+                            {p for p in source.rglob("*") if p.is_file()}, files
                         )
                         dest = Path(tmp) / client / "skills" / name
                         self.assertEqual(validate_skill(source / "SKILL.md"), [])
                         shutil.copytree(source, dest)
-                        self.assertEqual(
-                            (dest / "SKILL.md").read_bytes(),
-                            (source / "SKILL.md").read_bytes(),
-                        )
+                        for path in files:
+                            self.assertEqual(
+                                (dest / path.relative_to(source)).read_bytes(),
+                                path.read_bytes(),
+                            )
                         self.assertEqual(validate_skill(dest / "SKILL.md"), [])

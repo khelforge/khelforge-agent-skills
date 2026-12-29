@@ -5,6 +5,7 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+SKILL_FILE = re.compile(r"skills/[^/]+/(?:SKILL|references/[a-z0-9-]+)\.md")
 RULES = {
     "private key": re.compile(rb"-----BEGIN (?:[A-Z0-9]+ )*PRIVATE KEY-----"),
     "GitHub token": re.compile(rb"(?:gh[pousr]_[A-Za-z0-9]{36,}|github_pat_[A-Za-z0-9_]{40,})"),
@@ -22,7 +23,7 @@ def check_file(relative: str, mode: str, data: bytes) -> list[str]:
         errors.append("environment file")
     if path.suffix.lower() in {".pem", ".key", ".p12", ".pfx", ".kdbx"}:
         errors.append("potential credential file")
-    if path.parts[0] == "skills" and (len(path.parts) != 3 or path.name != "SKILL.md"):
+    if path.parts[0] == "skills" and not SKILL_FILE.fullmatch(relative):
         errors.append("unexpected skill attachment")
     if b"\x00" in data:
         errors.append("binary content")
