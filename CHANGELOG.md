@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Accept Markdown files directly inside a skill's `references` directory, such as the film-production realism standard. Scripts, nested directories and other file types stay forbidden.
 - Add 15 portable workflows covering web and service design, defensive engineering, kernels, architecture, games, graphics, desktop applications, operations, performance, branding, documentation, research, AI and MCP.
 - Link each workflow from the catalog, add an independent practice scenario for each one and check catalog coverage and project-local copies in CI.
 - Route film work by authorization and evidence. Add a read-only plan checker for bilingual scripts, timing, edit splits and credits. Keep missing take timings and unverified edits visible.
